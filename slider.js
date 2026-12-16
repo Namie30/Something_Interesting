@@ -832,3 +832,31 @@ const bnT = (key, fb) => (window.bionovaI18n?.T?.[bnLang()]?.[key]) ?? fb;
   });
   window.addEventListener('scroll', () => tip.classList.remove('visible'), { passive: true });
 })();
+
+
+/* ─────────────────────────────────────────────
+   Book a call — opens the Google Calendar booking page in a dialog.
+   Google collects the name + email and sends the invite; no server needed.
+───────────────────────────────────────────── */
+(() => {
+  const dlg   = document.getElementById('bookDialog');
+  const frame = document.getElementById('bookFrame');
+  const load  = document.getElementById('bookLoading');
+  if (!dlg || !frame || typeof dlg.showModal !== 'function') return; // links still open the page in a new tab
+
+  frame.addEventListener('load', () => { if (frame.src) load?.classList.add('is-done'); });
+
+  document.querySelectorAll('[data-book]').forEach(btn => btn.addEventListener('click', e => {
+    e.preventDefault();
+    const toggle = document.getElementById('nav-toggle');
+    if (toggle) toggle.checked = false;
+    if (!frame.src) frame.src = frame.dataset.src;
+    dlg.showModal();
+    document.documentElement.classList.add('book-open');
+  }));
+
+  const close = () => dlg.close();
+  dlg.querySelector('.book-close')?.addEventListener('click', close);
+  dlg.addEventListener('click', e => { if (e.target === dlg) close(); });   // click on the backdrop
+  dlg.addEventListener('close', () => document.documentElement.classList.remove('book-open'));
+})();

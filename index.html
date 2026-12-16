@@ -35,7 +35,7 @@
   </noscript>
 
   <link rel="icon" type="image/png" href="Images/bionova-logo.png">
-  <link rel="stylesheet" href="design.css?v=20261216c"/>
+  <link rel="stylesheet" href="design.css?v=20261216d"/>
 </head>
 <body>
 
@@ -75,7 +75,7 @@
           <button class="lang-btn" data-lang="en" type="button">EN</button>
           <button class="lang-btn" data-lang="ka" type="button">ქარ</button>
         </div>
-        <a href="#contact" class="btn btn-sm nav-cta" data-i18n="nav.quote">Get a quote</a>
+        <a href="https://calendar.app.google/b3vnKXUbuvQoYWkVA" class="btn btn-sm nav-cta" data-book data-i18n="nav.book">Book a call</a>
       </nav>
       <label class="nav-backdrop" for="nav-toggle" aria-hidden="true"></label>
     </div>
@@ -706,6 +706,11 @@
         <p data-i18n="contact.p">We'll help you turn organic waste into energy and new revenue. Tell us about your farm and we'll size the right digester.</p>
       </div>
       <div class="contact-cards">
+        <a class="book-card" href="https://calendar.app.google/b3vnKXUbuvQoYWkVA" data-book>
+          <span class="book-ico"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></span>
+          <span class="book-txt"><b data-i18n="book.card.title">Book a free call</b><small data-i18n="book.card.sub">See when we're free, pick a time, get a calendar invite.</small></span>
+          <span class="book-go"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
         <a class="contact-card" href="tel:+995599218829"><i class="fa-solid fa-phone"></i><span><small data-i18n="contact.call">Call us</small><b>+995 599 21 88 29</b></span></a>
         <a class="contact-card" href="mailto:info@bionovadigesters.com"><i class="fa-solid fa-envelope"></i><span><small data-i18n="contact.mail">Email us</small><b>info@bionovadigesters.com</b></span></a>
         <div class="contact-social">
@@ -721,6 +726,30 @@
   </section>
 
   </main>
+
+  <!-- ═══ BOOK A CALL — Google Calendar appointment page, no server needed ═══ -->
+  <dialog class="book-dialog" id="bookDialog" aria-labelledby="bookTitle">
+    <div class="book-head">
+      <div>
+        <span class="book-kicker"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> <span data-i18n="book.eyebrow">Book a call</span></span>
+        <h3 id="bookTitle" data-i18n="book.title">Talk to the BioNova team</h3>
+        <ol class="book-steps">
+          <li><b>1</b><span data-i18n="book.s1">Pick a free time</span></li>
+          <li><b>2</b><span data-i18n="book.s2">Enter your name and email</span></li>
+          <li><b>3</b><span data-i18n="book.s3">Get a calendar invite</span></li>
+        </ol>
+      </div>
+      <button class="book-close" type="button" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <div class="book-frame">
+      <div class="book-loading" id="bookLoading"><span class="book-spinner"></span><span data-i18n="book.loading">Loading available times…</span></div>
+      <iframe id="bookFrame" title="Book a call with BioNova" data-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1BKNVaRgLrnMBLnF0vF12eMiBfDpkLata-VomoSRfePJ159D8YGa_j8fNY2OTeIP5lI-f5CVLr?gv=true" loading="lazy"></iframe>
+    </div>
+    <div class="book-foot">
+      <span><i class="fa-solid fa-lock" aria-hidden="true"></i> <span data-i18n="book.foot">Booking is handled securely by Google Calendar.</span></span>
+      <a href="https://calendar.app.google/b3vnKXUbuvQoYWkVA" target="_blank" rel="noopener"><span data-i18n="book.newtab">Open in a new tab</span> <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    </div>
+  </dialog>
 
   <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 
@@ -747,13 +776,13 @@
     </div>
   </div>
 
-  <script src="language.js?v=20261216c" defer></script>
-  <script src="effects.js?v=20261216c" defer></script>
-  <script src="slider.js?v=20261216c" defer></script>
-  <script src="map.js?v=20261216c" defer></script>
+  <script src="language.js?v=20261216d" defer></script>
+  <script src="effects.js?v=20261216d" defer></script>
+  <script src="slider.js?v=20261216d" defer></script>
+  <script src="map.js?v=20261216d" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/examples/js/loaders/GLTFLoader.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/examples/js/controls/OrbitControls.js" defer></script>
-  <script src="digester-viewer.js?v=20261216c" defer></script>
+  <script src="digester-viewer.js?v=20261216d" defer></script>
 </body>
 </html>
