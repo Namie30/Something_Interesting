@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>BioNova - From Waste to Energy</title>
-  <meta name="description" content="BioNova builds smart, farm-ready biodigesters that convert manure and food waste into biogas, electricity, and bio-fertilizer, up to 3× more affordable than competitors, with full IoT monitoring." />
+  <meta name="description" content="BioNova builds smart, farm-ready biodigesters that convert manure into biogas, electricity and bio-fertilizer, up to 3× more affordable than competitors, with full IoT monitoring. Three digesters under construction across Georgia." />
   <meta property="og:title" content="BioNova – From Waste to Energy" />
   <meta property="og:description" content="Farm-ready biodigesters with real-time IoT control. Convert organic waste into clean energy, electricity, and bio-fertilizer." />
   <meta property="og:image" content="Images/bionova-logo.png" />
@@ -12,26 +12,21 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-X9Y5JSMLPN"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X9Y5JSMLPN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X9Y5JSMLPN');
+  </script>
 
-  gtag('config', 'G-X9Y5JSMLPN');
-</script>
+  <meta name="theme-color" content="#062418"/>
 
-  <meta name="theme-color" content="#158551"/>
-
-  <!-- Google Fonts — one request, preconnected, variable axis 400..900.
-       The CSS declares font-weight 800 (36x) and 900 (14x); previously only
-       400/700 were loaded, so those all rendered as synthesized faux-bold. -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..900&family=Space+Grotesk:wght@500..700&display=swap"/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..900&family=Space+Grotesk:wght@500..700&display=swap"/>
 
-  <!-- FontAwesome — loaded non-blocking so it can't hold up first paint -->
+  <!-- FontAwesome — non-blocking -->
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         referrerpolicy="no-referrer" media="print" onload="this.media='all'"/>
@@ -39,11 +34,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer"/>
   </noscript>
 
-  <link rel="icon" type="image/x-icon" href="Images/bionova-logo.png">
-
-  <!-- Main stylesheet -->
-  <link rel="stylesheet" href="design.css"/>
-
+  <link rel="icon" type="image/png" href="Images/bionova-logo.png">
+  <link rel="stylesheet" href="design.css?v=20261216c"/>
 </head>
 <body>
 
@@ -56,41 +48,40 @@
   </div>
   <script>try{if(sessionStorage.getItem('bnIntro')){document.getElementById('pageIntro').classList.add('intro-off')}else{sessionStorage.setItem('bnIntro','1')}}catch(e){}</script>
 
-  <!-- Scroll progress bar -->
+  <a class="skip-link" href="#product">Skip to content</a>
   <div id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- ═══ HEADER ═══ -->
-  <header>
-    <div class="container header-container">
-      <div class="logo-container">
-        <img src="Images/bionova-logo.png" alt="BioNova Logo" class="logo-img"/>
-        <h1 class="logo">BioNova</h1>
-      </div>
+  <!-- ═══════════════ HEADER ═══════════════ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="BioNova home">
+        <img src="Images/bionova-logo.png" alt="" width="68" height="36"/>
+        <span>BioNova</span>
+      </a>
 
-      <!-- Mobile menu toggle -->
       <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation"/>
-      <label for="nav-toggle" class="hamburger" aria-hidden="true">
-        <span></span><span></span><span></span>
-      </label>
+      <label for="nav-toggle" class="hamburger" aria-hidden="true"><span></span><span></span><span></span></label>
 
-      <nav>
+      <nav class="site-nav" aria-label="Main">
         <ul>
-          <li><a href="#about"        data-i18n="nav.about">What We Do</a></li>
-          <li><a href="#why"          data-i18n="nav.why">Why BioNova</a></li>
-          <li><a href="#how-it-works" data-i18n="nav.how">How It Works</a></li>
-          <li><a href="#pricing"      data-i18n="nav.pricing">Pricing</a></li>
-          <li><a href="#calculator"   data-i18n="nav.savings">Savings</a></li>
-          <li><a href="#achievements" data-i18n="nav.wins">Our Wins</a></li>
-          <li><a href="#blog"         data-i18n="nav.blog">Blog</a></li>
-          <li><a href="#founders"     data-i18n="nav.team">Team</a></li>
-          <li><a href="#partners"     data-i18n="nav.partners">Partners</a></li>
-          <li><a href="#contact"      data-i18n="nav.contact">Contact</a></li>
+          <li><a href="#product"  data-i18n="nav.product">Product</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#pricing"  data-i18n="nav.pricing">Pricing</a></li>
+          <li><a href="#impact"   data-i18n="nav.impact">Recognition</a></li>
+          <li><a href="#team"     data-i18n="nav.team">Team</a></li>
+          <li><a href="#contact"  data-i18n="nav.contact">Contact</a></li>
         </ul>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="ka" type="button">ქარ</button>
+        </div>
+        <a href="#contact" class="btn btn-sm nav-cta" data-i18n="nav.quote">Get a quote</a>
       </nav>
       <label class="nav-backdrop" for="nav-toggle" aria-hidden="true"></label>
-
     </div>
   </header>
+
+  <main>
 
   <!-- ═══ HERO — Cinematic dark forest + particles ═══ -->
   <section id="hero" class="hero-sdgs" aria-label="BioNova hero">
@@ -106,10 +97,10 @@
       <h2 data-i18n="hero.title">Welcome to BioNova</h2>
       <p class="slogan">Farm-ready biodigesters with real-time control.</p>
       <div class="hero-cta">
-        <a href="#why" class="btn" data-i18n="hero.cta1">Why we're different</a>
+        <a href="#product" class="btn" data-i18n="hero.cta1">Why we're different</a>
         <a href="#pricing" class="btn btn-outline" data-i18n="hero.cta2">See pricing</a>
       </div>
-      <a href="#why" class="scroll-down" aria-label="Scroll down">
+      <a href="#product" class="scroll-down" aria-label="Scroll down">
         <i class="fas fa-chevron-down"></i>
       </a>
     </div>
@@ -143,940 +134,626 @@
     </div>
   </section>
 
-  <!-- ═══ ABOUT ═══ -->
-  <section id="about">
-    <div class="container about-container">
-      <div class="about-text">
-        <div class="about-eyebrow">
-          <span class="about-eyebrow-dot"></span>
-          <span data-i18n="about.eyebrow">Our Mission</span>
-        </div>
-        <h2 data-i18n="about.h2">What We Do</h2>
-        <p data-i18n="about.p">
-          BioNova builds modular, smart, farm-ready biodigesters that convert manure and food waste into biogas, electricity,
-          and high-value bio-fertilizer. Our compact systems are built from smart, durable materials and come with an
-          IoT app so farmers can monitor output, savings, and system health from anywhere.
-        </p>
-        <div class="about-tagline" data-i18n-html="about.tagline">
-          In short: <strong>Clean energy + new revenue + remote control</strong> Purpose-built for farms.
-        </div>
-        <div class="about-badges">
-          <span class="chip"><i class="fa-solid fa-leaf"></i> <span data-i18n="about.chip.renewable">Renewable Energy</span></span>
-          <span class="chip"><i class="fa-solid fa-tractor"></i> <span data-i18n="about.chip.farm">Farm-Ready</span></span>
-          <span class="chip"><i class="fa-solid fa-mobile-screen"></i> <span data-i18n="about.chip.app">App Included</span></span>
-          <span class="chip"><i class="fa-solid fa-wifi"></i> <span data-i18n="about.chip.iot">IoT Monitored</span></span>
-        </div>
-        <div class="about-stats">
-          <div class="about-stat">
-            <span class="about-stat-num" id="stat-af">3×</span>
-            <span class="about-stat-label" data-i18n-html="about.stat.affordable">More affordable<br>vs competitors</span>
-          </div>
-          <div class="about-stat">
-            <span class="about-stat-num" id="stat-rv">3</span>
-            <span class="about-stat-label" data-i18n-html="about.stat.revenue">Revenue<br>streams</span>
-          </div>
-          <div class="about-stat">
-            <span class="about-stat-num" id="stat-mon">24/7</span>
-            <span class="about-stat-label" data-i18n-html="about.stat.monitoring">Remote<br>monitoring</span>
-          </div>
-        </div>
-      </div>
-      <div class="about-image">
-        <div class="about-img-card">
-          <div class="about-img-topbar"></div>
-          <img src="Images/DigesterV2.png" alt="BioNova modular biodigester render" loading="lazy"/>
-          <div class="about-output-pills">
-            <span class="about-out-pill pill-gas"><i class="fa-solid fa-fire-flame-curved"></i> <span data-i18n="about.pill.gas">Biogas</span></span>
-            <span class="about-out-pill pill-elec"><i class="fa-solid fa-bolt"></i> <span data-i18n="about.pill.elec">Electricity</span></span>
-            <span class="about-out-pill pill-fert"><i class="fa-solid fa-seedling"></i> <span data-i18n="about.pill.fert">Bio-Fertilizer</span></span>
-          </div>
-          <div class="about-iot-badge">
-            <span class="about-iot-dot"></span>
-            <span class="about-iot-text" data-i18n="about.iot">Live monitoring active</span>
-          </div>
-        </div>
-        <button class="digester-eye-btn" id="digesterEyeBtn" aria-label="View digester details" style="display:none">
-          <i class="fa-solid fa-eye"></i>
-          <span>View Details</span>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ DIGESTER 3D VIEWER MODAL ═══ -->
-  <div class="dm-overlay" id="dmOverlay">
-    <div class="dm-modal" role="dialog" aria-modal="true" aria-label="BioNova Digester 3D Viewer">
-      <div class="dm-top-bar"></div>
-
-      <button class="dm-close" id="dmClose" aria-label="Close">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-
-      <!-- Canvas -->
-      <div class="dm-viewer-wrap">
-        <canvas id="dmCanvas" class="dm-canvas"></canvas>
-        <div id="dmSpinner" class="dm-spinner">Loading…</div>
-        <div class="dm-part-label" id="dmPartLabel"></div>
-        <div class="dm-viewer-hint">
-          <i class="fa-solid fa-rotate"></i> Drag to rotate &nbsp;·&nbsp;
-          <i class="fa-solid fa-hand-pointer"></i> Click a part to select it
-        </div>
-      </div>
-
-      <!-- Controls -->
-      <div class="dm-controls">
-        <button class="dm-wire-btn" id="dmWireframe">
-          <i class="fa-solid fa-border-none"></i> Wireframe
-        </button>
-        <div class="dm-color-group">
-          <span class="dm-color-lbl">Color</span>
-          <div class="dm-swatches">
-            <button class="dm-swatch dm-swatch-active" data-color="original" title="Reset"></button>
-            <button class="dm-swatch" data-color="#3b82f6" style="background:#3b82f6" title="Blue"></button>
-            <button class="dm-swatch" data-color="#ef4444" style="background:#ef4444" title="Red"></button>
-            <button class="dm-swatch" data-color="#f97316" style="background:#f97316" title="Orange"></button>
-            <button class="dm-swatch" data-color="#a855f7" style="background:#a855f7" title="Purple"></button>
-            <button class="dm-swatch" data-color="#facc15" style="background:#facc15" title="Gold"></button>
-            <button class="dm-swatch" data-color="#ffffff" style="background:#e5e5e5" title="White"></button>
-          </div>
-        </div>
-      </div>
-      <p class="dm-select-hint">Select a part first to recolor only that part, or paint the whole model at once</p>
-
-    </div>
-  </div>
-
-  <!-- ═══ WHY BIONOVA ═══ -->
-  <section id="why">
+  <!-- ═══════════════ PRODUCT (what / how / why / app / setup) ═══════════════ -->
+  <section id="product" class="section">
     <div class="container">
-      <span class="eyebrow"><i class="fa-solid fa-award"></i><span data-i18n="why.eyebrow">The Difference</span></span>
-        <h2 data-i18n="why.h2">Why BioNova Is Different</h2>
-      <div class="value-grid">
-        <div class="value-card">
-          <div class="value-icon"><i class="fa-solid fa-tractor"></i></div>
-          <h3 data-i18n="why.c1.h3">Designed for Farmers</h3>
-          <p data-i18n="why.c1.p">Compact footprint, manure-first design, and easy access to service points. Works on small and mid-size farms without civil-engineering headaches.</p>
+      <header class="sec-head">
+        <span class="eyebrow" data-i18n="product.eyebrow">What we do</span>
+        <h2 data-i18n="product.h2">From farm waste to clean energy</h2>
+        <p data-i18n="product.p">BioNova builds modular, smart, farm-ready biodigesters that turn manure into biogas, electricity and high-value bio-fertilizer, with an IoT app to monitor output, savings and system health from anywhere.</p>
+      </header>
+
+      <!-- 3-stage flow -->
+      <ol class="flow">
+        <li class="flow-step">
+          <div class="flow-img"><img src="Images/Cow - Poop.png" alt="" loading="lazy"/></div>
+          <span class="flow-num">01</span>
+          <h3 data-i18n="flow.1.h">Organic waste in</h3>
+          <p data-i18n="flow.1.p">Manure collected daily from your livestock, 20–30 kg per animal.</p>
+        </li>
+        <li class="flow-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></li>
+        <li class="flow-step flow-step-main">
+          <div class="flow-img"><img src="Images/DigesterV2.png" alt="" loading="lazy"/></div>
+          <span class="flow-num">02</span>
+          <h3 data-i18n="flow.2.h">BioNova digester</h3>
+          <p data-i18n="flow.2.p">Smart anaerobic digestion right on your farm, monitored 24/7 through our app.</p>
+        </li>
+        <li class="flow-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></li>
+        <li class="flow-step">
+          <div class="flow-img"><img src="Images/Electricity.png" alt="" loading="lazy"/></div>
+          <span class="flow-num">03</span>
+          <h3 data-i18n="flow.3.h">3 revenue streams</h3>
+          <p data-i18n="flow.3.p">Biogas, electricity and bio-fertilizer, all from the same unit.</p>
+        </li>
+      </ol>
+
+      <!-- Tabs: why / app / setup -->
+      <div class="tabs" data-tabs>
+        <div class="tab-list" role="tablist" aria-label="Product details">
+          <button class="tab is-active" role="tab" aria-selected="true"  aria-controls="tp-why"   id="t-why"><i class="fa-solid fa-award"></i> <span data-i18n="tab.why">Why BioNova</span></button>
+          <button class="tab"           role="tab" aria-selected="false" aria-controls="tp-app"   id="t-app"   tabindex="-1"><i class="fa-solid fa-mobile-screen"></i> <span data-i18n="tab.app">The app</span></button>
+          <button class="tab"           role="tab" aria-selected="false" aria-controls="tp-setup" id="t-setup" tabindex="-1"><i class="fa-solid fa-screwdriver-wrench"></i> <span data-i18n="tab.setup">Setup</span></button>
         </div>
-        <div class="value-card">
-          <div class="value-icon"><i class="fa-solid fa-coins"></i></div>
-          <h3 data-i18n-html="why.c2.h3">Up to <span class="highlight">3× more affordable</span></h3>
-          <p data-i18n="why.c2.p">We use cost-efficient, corrosion-resistant materials and optimized fabrication to cut CAPEX, without compromising durability.</p>
+
+        <div class="tab-panel is-active" role="tabpanel" id="tp-why" aria-labelledby="t-why">
+          <div class="why-grid">
+            <article class="why-card">
+              <i class="fa-solid fa-tractor"></i>
+              <h3 data-i18n="why.c1.h3">Designed for farmers</h3>
+              <p data-i18n="why.c1.p">Compact footprint, manure-first design and easy service access. Works on small and mid-size farms without civil-engineering headaches.</p>
+            </article>
+            <article class="why-card why-card-hl">
+              <i class="fa-solid fa-coins"></i>
+              <h3 data-i18n="why.c2.h3">Up to 3× more affordable</h3>
+              <p data-i18n="why.c2.p">Cost-efficient, corrosion-resistant materials and optimized fabrication cut CAPEX, without compromising durability.</p>
+            </article>
+            <article class="why-card">
+              <i class="fa-solid fa-puzzle-piece"></i>
+              <h3 data-i18n="why.c3.h3">LEGO-style setup</h3>
+              <p data-i18n="why.c3.p">Pre-fabricated modules with quick-connect piping and color-coded ports. Most installs are done in days, not weeks.</p>
+            </article>
+            <article class="why-card">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+              <h3 data-i18n="why.c4.h3">Full app control</h3>
+              <p data-i18n="why.c4.p">Monitor gas, electricity and fertilizer production, track savings, plan maintenance and get alerts from any device.</p>
+            </article>
+          </div>
         </div>
-        <div class="value-card">
-          <div class="value-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
-          <h3 data-i18n="why.c3.h3">LEGO-Style Setup</h3>
-          <p data-i18n="why.c3.p">Ships as pre-fabricated modules with quick-connect piping and color-coded ports. Most installs are done in days, not weeks.</p>
+
+        <div class="tab-panel" role="tabpanel" id="tp-app" aria-labelledby="t-app" hidden>
+          <div class="app-grid">
+            <div class="app-copy">
+              <h3 data-i18n="app.h2">The BioNova app</h3>
+              <p data-i18n="app.p">Every unit ships with our monitoring &amp; analytics app. See real-time production, savings and uptime, and share reports with co-ops, banks and partners.</p>
+              <ul class="check-list">
+                <li data-i18n="app.li1">Biogas, electricity &amp; fertilizer dashboards</li>
+                <li data-i18n="app.li2">Smart alerts for pH, temperature &amp; feed rate</li>
+                <li data-i18n="app.li3">Savings &amp; revenue tracking</li>
+                <li data-i18n="app.li4">Secure cloud access from any device</li>
+              </ul>
+              <div class="kpis" id="appKpis">
+                <div><b id="kpi-gas">0</b><small data-i18n="app.kpi.gas">m³ biogas / day</small></div>
+                <div><b id="kpi-elec">0</b><small data-i18n="app.kpi.elec">kWh electricity / day</small></div>
+                <div><b id="kpi-fert">0</b><small data-i18n="app.kpi.fert">liters fertilizer / day</small></div>
+              </div>
+              <small class="muted" data-i18n="app.kpi.note">One BN-108 at full load.</small>
+            </div>
+            <div class="app-shot"><img src="Images/BioNova_App2.png" alt="BioNova app dashboard" loading="lazy"/></div>
+          </div>
         </div>
-        <div class="value-card">
-          <div class="value-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
-          <h3 data-i18n="why.c4.h3">Full App Control</h3>
-          <p data-i18n="why.c4.p">Monitor gas, electricity, and fertilizer production, track savings, plan maintenance, and get alerts, from any device, anywhere.</p>
+
+        <div class="tab-panel" role="tabpanel" id="tp-setup" aria-labelledby="t-setup" hidden>
+          <ol class="steps">
+            <li><i class="fa-solid fa-box-open"></i><h3 data-i18n="setup.1.h4">Deliver</h3><p data-i18n="setup.1.p">Pre-fabricated modules arrive on site.</p></li>
+            <li><i class="fa-solid fa-puzzle-piece"></i><h3 data-i18n="setup.2.h4">Connect</h3><p data-i18n="setup.2.p">Quick-connect pipes &amp; color-coded ports.</p></li>
+            <li><i class="fa-solid fa-gauge-high"></i><h3 data-i18n="setup.3.h4">Start up</h3><p data-i18n="setup.3.p">Guided commissioning via the app.</p></li>
+            <li><i class="fa-solid fa-chart-line"></i><h3 data-i18n="setup.4.h4">Monitor</h3><p data-i18n="setup.4.p">Track output, savings and maintenance.</p></li>
+          </ol>
         </div>
-      </div>
-      <div class="mini-proof">
-        <div class="proof-pill"><i class="fa-solid fa-sack-dollar"></i> <span data-i18n="why.proof1">Lower up-front cost</span></div>
-        <div class="proof-pill"><i class="fa-solid fa-bolt"></i> <span data-i18n="why.proof2">Faster commissioning</span></div>
-        <div class="proof-pill"><i class="fa-solid fa-chart-line"></i> <span data-i18n="why.proof3">Data-driven ROI</span></div>
-        <div class="proof-pill"><i class="fa-solid fa-screwdriver-wrench"></i> <span data-i18n="why.proof4">Easy maintenance</span></div>
       </div>
     </div>
   </section>
 
-  <!-- ═══ APP ═══ -->
-  <section id="app">
-    <div class="container app-container">
-      <div class="app-text">
-        <span class="eyebrow"><i class="fa-solid fa-mobile-screen"></i><span data-i18n="app.eyebrow">Smart Monitoring</span></span>
-        <h2 data-i18n="app.h2">The BioNova App</h2>
-        <p data-i18n="app.p">Every BioNova unit ships with our monitoring & analytics app. Farmers see real-time production, savings, uptime and can share reports with co-ops, banks, and partners.</p>
-        <ul class="app-list">
-          <li><i class="fa-solid fa-gas-pump"></i> <span data-i18n="app.li1">Biogas, electricity &amp; fertilizer dashboards</span></li>
-          <li><i class="fa-solid fa-bell"></i> <span data-i18n="app.li2">Smart alerts for pH, temperature &amp; feed rate</span></li>
-          <li><i class="fa-solid fa-money-bill-trend-up"></i> <span data-i18n="app.li3">Savings &amp; revenue tracking</span></li>
-          <li><i class="fa-solid fa-cloud"></i> <span data-i18n="app.li4">Secure cloud access from any device</span></li>
+  <!-- ═══════════════ PROJECTS MAP ═══════════════ -->
+  <section id="projects" class="section section-dark">
+    <div class="container projects-grid">
+      <div class="projects-copy">
+        <span class="eyebrow eyebrow-light" data-i18n="proj.eyebrow">Projects</span>
+        <h2 data-i18n="proj.h2">Digesters going up across Georgia</h2>
+        <p data-i18n="proj.p">Three BioNova digesters are under construction right now: two in western Georgia near the Black Sea coast, and one in Kakheti.</p>
+
+        <ul class="site-list" id="siteList">
+          <li><button type="button" class="site-item" data-site="1">
+            <span class="site-num">1</span>
+            <span class="site-txt"><b data-i18n="proj.s1.name">Khobi, Samegrelo</b><small data-i18n="proj.s1.note">Western Georgia · near the Black Sea</small></span>
+            <span class="site-meta"><span class="model-tag">BN-200</span><span class="status"><span class="status-dot"></span><span data-i18n="proj.status">Under construction</span></span></span>
+          </button></li>
+          <li><button type="button" class="site-item" data-site="2">
+            <span class="site-num">2</span>
+            <span class="site-txt"><b data-i18n="proj.s2.name">Didi Nedzi, Samegrelo</b><small data-i18n="proj.s2.note">Western Georgia · near Khobi</small></span>
+            <span class="site-meta"><span class="model-tag">BN-200</span><span class="status"><span class="status-dot"></span><span data-i18n="proj.status">Under construction</span></span></span>
+          </button></li>
+          <li><button type="button" class="site-item" data-site="3">
+            <span class="site-num">3</span>
+            <span class="site-txt"><b data-i18n="proj.s3.name">Kakheti</b><small data-i18n="proj.s3.note">Eastern Georgia · farming heartland</small></span>
+            <span class="site-meta"><span class="model-tag">BN-108</span><span class="status"><span class="status-dot"></span><span data-i18n="proj.status">Under construction</span></span></span>
+          </button></li>
         </ul>
-        <div class="kpi-wrap">
-          <div class="kpi"><span id="kpi-gas">0</span><small data-i18n="app.kpi.gas">m³ biogas / day</small></div>
-          <div class="kpi"><span id="kpi-elec">0</span><small data-i18n="app.kpi.elec">kWh electricity / day</small></div>
-          <div class="kpi"><span id="kpi-fert">0</span><small data-i18n="app.kpi.fert">liters fertilizer / day</small></div>
-        </div>
-        <a href="#calculator" class="btn" data-i18n="app.cta">Estimate your savings</a>
+        <a href="#contact" class="btn btn-light" data-i18n="proj.cta">Bring BioNova to your farm</a>
       </div>
-      <div class="app-image">
-        <img src="Images/BioNova_App2.png" alt="BioNova App dashboard preview" loading="lazy"/>
-      </div>
+
+      <figure class="geo-map" id="geoMap">
+        <svg viewBox="0 0 1000 510" role="img" aria-labelledby="mapTitle">
+          <title id="mapTitle">Map of Georgia showing three BioNova digesters under construction</title>
+          <defs>
+            <radialGradient id="seaGrad" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#3aa0d8" stop-opacity=".75"/>
+              <stop offset=".6" stop-color="#3aa0d8" stop-opacity=".28"/>
+              <stop offset="1" stop-color="#3aa0d8" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="pinGlow">
+              <stop offset="0" stop-color="#ffd977" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#ffd977" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse class="geo-sea" cx="130" cy="300" rx="300" ry="260" fill="url(#seaGrad)"/>
+          <text class="geo-sea-lbl" x="70" y="330" data-i18n="proj.sea">Black Sea</text>
+          <g class="geo-regions">
+<path class="geo-region" data-region="abkhazia" data-name-en="Abkhazia" data-name-ka="აფხაზეთი" d="M322.8,85.5L317.4,85.9L310.6,90.0L305.8,85.5L296.8,86.7L294.3,84.4L289.9,83.6L286.9,79.5L283.7,80.6L281.6,86.6L275.0,87.6L267.1,83.5L264.5,80.6L259.7,83.1L253.1,81.1L248.2,82.9L227.4,67.4L220.3,65.9L219.5,57.7L217.9,55.9L211.9,55.5L208.5,59.3L205.2,60.4L200.3,56.9L195.1,55.9L180.0,49.1L176.4,48.8L173.5,51.7L168.3,51.2L160.0,42.4L157.3,41.5L154.0,43.4L149.5,42.5L147.7,38.9L144.7,36.9L143.1,32.0L133.5,30.5L121.6,23.0L114.2,21.3L111.1,17.2L103.4,20.1L100.1,24.2L96.2,25.6L78.7,18.5L74.6,19.9L63.5,18.2L51.0,12.3L28.3,17.6L26.9,25.2L23.2,28.8L19.5,38.6L16.2,42.9L15.6,51.6L25.9,53.3L38.5,61.1L49.5,65.0L52.9,73.8L55.1,90.9L64.2,98.7L70.2,93.3L76.3,95.9L82.7,99.9L89.6,99.4L98.9,109.3L108.4,107.6L114.2,110.4L132.1,110.8L139.8,112.6L154.9,130.9L159.4,128.2L164.4,127.5L166.3,128.9L171.6,139.8L174.8,157.8L181.2,167.0L184.7,167.7L192.5,166.2L205.2,171.8L215.4,173.9L219.1,176.0L226.8,188.8L231.5,205.3L238.0,240.8L245.4,237.1L253.9,236.6L251.3,228.1L256.0,227.5L272.8,216.4L280.4,210.6L289.1,199.7L295.9,196.5L293.8,191.4L294.4,186.4L291.5,184.2L289.7,178.6L295.7,176.4L296.8,171.8L295.3,169.8L292.9,169.6L290.7,171.4L289.4,170.7L285.3,156.0L295.5,147.4L289.9,145.4L287.4,139.3L289.6,134.1L284.7,131.2L283.2,127.8L288.2,122.4L294.2,122.4L303.5,117.5L309.9,116.2L311.3,111.5L321.4,97.0L324.8,94.0L322.8,85.5Z"/>
+            <path class="geo-region" data-region="kakheti" data-name-en="Kakheti" data-name-ka="კახეთი" d="M783.3,427.3L791.2,429.8L796.0,435.2L799.7,435.0L803.9,430.8L807.0,430.5L813.6,435.9L822.2,438.5L824.3,443.5L826.9,445.0L833.9,445.1L840.7,447.7L847.4,446.7L848.5,450.2L843.1,452.2L840.2,456.0L840.8,460.2L846.8,468.7L856.2,475.5L867.8,477.9L871.8,482.0L877.0,484.4L893.1,482.2L896.3,485.0L898.5,485.3L905.1,479.2L919.2,483.1L924.7,482.3L937.5,495.9L938.9,499.1L949.5,499.8L952.7,506.3L955.8,508.5L963.7,497.3L968.4,497.6L970.9,500.9L975.2,500.4L979.5,487.3L979.2,480.3L985.0,473.3L986.3,468.3L990.0,465.4L990.4,462.1L985.7,459.4L984.8,453.2L981.7,451.8L980.3,446.9L976.2,443.3L969.8,442.0L956.3,436.3L949.5,430.5L946.3,429.4L944.5,426.7L934.9,422.2L927.7,408.8L928.4,406.7L933.8,407.5L932.5,401.3L927.8,399.0L926.5,401.7L924.8,401.4L923.2,396.2L918.9,402.0L915.1,398.9L914.0,394.8L911.4,373.9L913.2,368.2L917.7,370.6L920.5,368.0L927.6,366.5L941.3,354.1L944.2,348.2L943.3,344.3L945.6,340.3L941.8,334.9L934.0,333.6L929.5,335.8L925.6,333.9L922.2,326.9L920.0,326.4L921.4,322.2L917.2,320.3L907.4,324.1L905.0,321.2L899.8,325.1L896.7,321.8L895.5,316.2L890.0,319.1L888.1,318.2L887.2,315.2L882.3,314.6L880.2,316.5L878.3,318.3L875.0,316.2L874.1,312.4L871.7,310.9L872.7,307.0L869.6,302.7L863.0,300.9L858.3,302.2L855.7,300.8L852.8,302.8L850.3,298.7L846.6,297.3L846.5,293.1L827.5,281.2L828.8,273.8L833.5,266.8L838.0,267.5L841.3,265.3L845.2,266.2L848.4,263.6L846.8,248.3L852.3,236.2L851.6,227.3L841.8,229.6L839.0,224.6L833.7,225.4L826.1,222.8L825.4,219.2L822.4,216.2L818.6,217.4L816.0,216.2L811.1,218.0L798.1,215.6L791.9,220.0L788.8,220.4L786.7,218.9L784.8,211.4L782.7,210.7L781.3,216.3L778.2,220.1L779.3,224.3L777.9,230.9L769.6,239.0L770.9,244.0L769.8,247.1L773.2,250.3L772.8,257.0L769.5,259.0L763.5,260.1L759.6,265.6L756.1,267.1L755.4,271.6L751.0,279.6L750.6,287.2L748.6,291.3L749.2,295.7L743.3,299.3L743.5,301.3L748.4,304.2L744.8,309.0L745.4,311.6L747.3,315.0L751.7,318.3L746.8,324.5L746.7,326.6L750.7,331.9L757.0,332.3L759.6,334.4L763.5,334.0L766.6,337.0L766.8,339.7L758.9,344.4L751.0,338.4L740.6,343.3L742.5,346.3L746.9,348.3L744.9,353.5L748.6,354.2L751.4,364.5L755.8,371.3L758.6,371.6L760.3,367.5L763.4,369.1L762.2,374.1L765.3,376.2L769.3,382.4L765.1,383.8L765.6,388.3L768.7,394.5L764.5,398.3L763.0,401.8L764.9,406.1L768.3,408.3L771.2,412.6L774.9,412.0L784.8,419.2L785.1,420.9L782.0,422.0L783.3,427.3Z"/>
+            <path class="geo-region" data-region="kvemo-kartli" data-name-en="Kvemo Kartli" data-name-ka="ქვემო ქართლი" d="M744.9,353.5L731.2,350.9L725.9,353.6L724.7,355.7L720.6,354.2L718.3,355.1L722.9,359.3L719.6,363.4L719.0,368.3L715.2,370.9L721.9,377.4L721.3,380.5L734.2,383.3L740.0,381.1L737.4,389.0L733.0,391.4L731.8,393.5L724.7,392.2L723.6,396.0L720.9,391.3L708.8,391.1L707.2,387.9L698.2,384.8L697.4,382.5L691.8,379.2L685.8,383.1L680.8,382.6L675.1,374.4L671.5,371.3L667.4,370.0L661.3,370.7L658.7,373.8L649.8,374.5L646.3,372.9L640.2,366.9L636.9,370.1L633.0,370.3L630.7,372.7L627.7,371.7L624.3,373.5L620.3,373.4L617.3,370.8L607.1,374.1L593.5,372.8L585.1,373.6L577.3,371.8L574.9,368.8L572.7,371.2L572.3,375.3L567.6,378.5L567.2,381.6L557.4,376.5L554.7,376.9L550.6,380.5L551.6,389.7L550.7,400.0L547.9,409.8L545.0,413.5L547.6,415.7L554.1,416.2L561.2,415.5L565.3,413.7L569.0,414.2L573.7,419.0L573.7,422.1L577.4,424.7L578.8,427.9L578.6,441.2L583.1,443.3L587.3,453.0L583.8,460.3L582.5,468.0L588.7,478.5L588.1,487.7L591.0,488.4L594.7,485.1L603.2,481.7L617.7,481.2L619.8,478.2L619.1,473.2L620.2,471.6L624.4,473.3L628.4,471.7L629.5,476.7L640.0,478.2L642.1,477.4L642.9,473.6L646.0,473.7L656.2,481.4L660.2,482.8L666.2,481.0L672.4,481.5L677.8,479.6L679.3,482.4L681.3,475.4L683.8,473.2L692.4,474.6L699.7,478.0L704.2,476.1L710.6,475.8L723.2,478.5L724.5,477.5L723.1,476.0L714.9,473.8L712.1,471.6L710.4,468.4L711.6,461.7L714.4,461.0L717.4,464.8L731.6,468.7L735.0,463.2L738.9,460.6L745.5,459.2L750.9,452.6L754.2,452.2L765.0,437.4L767.9,437.8L774.8,432.4L777.0,427.9L780.8,428.5L783.3,427.3L782.0,422.0L785.1,420.9L784.8,419.2L774.9,412.0L771.9,413.2L768.3,408.3L764.9,406.1L763.1,400.8L768.7,393.4L765.6,388.3L765.1,383.8L769.3,382.4L765.3,376.2L762.2,374.1L763.4,369.1L760.3,367.5L758.6,371.6L755.8,371.3L751.4,364.5L748.6,354.2L744.9,353.5Z"/>
+            <path class="geo-region" data-region="tbilisi" data-name-en="Tbilisi" data-name-ka="თბილისი" d="M715.2,370.9L711.2,365.9L713.9,361.5L712.9,359.8L705.7,358.0L702.3,360.2L696.6,359.4L695.7,361.2L696.7,362.3L702.6,364.1L702.6,369.4L700.5,369.1L696.7,372.8L699.1,375.4L691.3,376.6L691.8,379.2L699.5,385.2L707.2,387.9L708.8,391.1L720.9,391.3L723.6,396.0L724.7,392.2L731.8,393.5L733.0,391.4L737.4,389.0L740.0,381.1L734.2,383.3L721.7,380.8L721.9,377.4L715.2,370.9Z"/>
+            <path class="geo-region" data-region="mtskheta-mtianeti" data-name-en="Mtskheta-Mtianeti" data-name-ka="მცხეთა-მთიანეთი" d="M782.7,210.7L781.1,209.8L779.6,204.3L775.1,202.6L772.9,197.1L764.5,188.5L762.1,183.9L751.3,183.9L744.9,187.0L735.0,177.2L732.1,176.1L723.5,176.3L721.3,178.1L718.9,188.5L714.0,191.6L711.8,201.9L708.5,201.6L704.5,197.1L701.2,186.0L701.7,182.0L692.4,175.7L687.8,177.0L678.4,177.0L673.6,173.9L668.4,175.6L665.7,178.5L668.0,185.8L655.4,182.7L650.6,184.3L639.9,181.9L629.3,190.3L625.1,198.9L626.7,200.2L624.6,203.7L628.3,206.5L630.3,205.0L633.4,206.1L636.8,213.1L641.6,216.3L641.0,220.3L638.1,224.0L635.5,224.9L633.6,228.8L636.6,232.8L637.8,242.1L643.3,245.1L643.2,248.1L639.3,254.4L643.2,262.6L644.4,269.0L639.8,273.3L636.4,280.1L628.8,285.2L632.1,290.1L628.5,293.2L630.9,302.2L627.4,310.3L630.3,313.3L632.4,308.7L635.0,309.1L634.0,314.8L635.1,317.6L637.5,313.9L642.1,312.7L642.9,310.6L661.0,313.5L663.7,318.7L664.4,326.7L671.9,337.8L673.7,342.9L673.5,347.2L671.8,349.3L665.6,347.3L664.3,349.7L661.5,351.0L663.7,351.9L664.9,354.5L659.5,366.5L661.3,370.7L665.4,369.8L671.5,371.3L680.0,382.0L682.5,383.3L685.8,383.1L691.8,379.2L692.0,375.7L699.1,375.4L696.7,372.8L700.5,369.1L702.2,370.1L702.6,364.1L696.7,362.3L695.7,361.2L696.6,359.4L702.3,360.2L705.7,358.0L712.9,359.8L713.9,361.5L711.2,365.9L715.2,370.9L719.0,368.3L719.6,363.4L722.9,359.3L718.3,355.1L720.6,354.2L724.7,355.7L725.9,353.6L731.2,350.9L744.9,353.5L746.9,348.3L742.5,346.3L740.6,343.3L748.7,338.8L752.8,339.1L758.9,344.4L761.9,341.8L766.1,341.1L766.9,337.9L763.5,334.0L759.6,334.4L757.0,332.3L750.7,331.9L746.7,326.6L746.8,324.5L751.7,318.3L747.3,315.0L745.4,311.6L744.8,309.0L748.4,304.2L743.5,301.3L743.3,299.3L749.2,295.7L748.6,291.3L750.6,287.2L751.0,279.6L755.4,271.6L756.1,267.1L759.6,265.6L763.5,260.1L769.5,259.0L772.8,257.0L773.2,250.3L769.8,247.1L770.9,244.0L769.6,239.0L777.9,230.9L779.3,224.3L778.2,220.1L781.3,216.3L782.7,210.7Z"/>
+            <path class="geo-region" data-region="samtskhe-javakheti" data-name-en="Samtskhe-Javakheti" data-name-ka="სამცხე-ჯავახეთი" d="M574.9,368.8L572.1,366.2L563.1,363.4L552.5,363.5L543.0,359.2L541.7,353.9L536.7,353.8L532.5,350.2L532.9,346.8L529.2,344.4L529.4,340.4L526.1,338.4L522.2,338.5L518.3,335.2L513.2,333.5L509.0,336.4L501.7,338.7L497.8,342.8L472.8,353.0L469.1,353.2L466.9,355.4L463.5,354.4L459.5,355.8L446.6,354.9L441.8,359.5L435.6,355.7L431.0,357.5L420.4,354.5L418.8,357.3L410.6,360.2L396.0,354.7L392.6,357.9L391.1,362.5L376.3,360.9L380.6,369.8L377.4,378.4L377.9,381.3L381.1,388.7L387.8,394.2L391.5,405.5L407.0,402.2L416.8,406.0L419.6,404.0L423.7,404.7L424.9,407.5L419.3,419.1L421.5,423.5L425.8,426.9L428.3,426.4L429.0,423.3L431.4,420.7L434.4,421.2L434.7,425.4L444.7,431.6L444.8,434.9L452.1,445.6L461.7,449.1L467.8,457.3L478.2,460.3L474.8,464.8L467.2,469.6L469.9,471.2L475.2,469.5L477.7,471.0L483.5,483.1L482.5,484.9L497.9,480.1L503.7,479.9L513.7,484.8L517.6,494.1L531.0,489.8L538.0,494.4L542.3,494.4L546.4,492.2L557.0,497.3L561.8,492.4L571.6,487.2L587.3,487.1L589.0,483.3L588.7,478.5L582.5,468.0L583.8,460.3L587.3,453.0L583.1,443.3L578.1,440.5L579.4,431.5L577.4,424.7L573.7,422.1L573.7,419.0L567.9,413.7L554.1,416.2L547.6,415.7L544.9,412.8L547.9,409.8L550.7,400.0L551.6,389.7L550.6,380.5L554.7,376.9L557.4,376.5L567.2,381.6L567.6,378.5L572.3,375.3L572.7,371.2L574.9,368.8Z"/>
+            <path class="geo-region" data-region="adjara" data-name-en="Adjara" data-name-ka="აჭარა" d="M376.7,360.8L367.4,358.3L366.2,354.0L360.2,351.8L356.4,356.5L351.6,356.7L347.7,359.2L341.6,359.1L336.5,363.0L333.3,356.4L326.3,357.2L322.3,355.3L319.5,355.7L317.9,360.0L316.3,360.5L314.8,357.2L310.4,356.2L300.4,349.8L297.7,342.6L294.9,340.5L291.7,339.9L288.8,343.4L283.6,340.8L273.9,341.6L270.6,340.5L272.0,351.2L270.9,361.0L264.6,377.9L256.2,391.3L253.9,391.9L251.5,390.4L244.2,397.7L242.4,400.9L240.7,412.3L238.6,417.3L242.6,417.6L253.2,424.4L261.2,422.5L263.4,423.1L262.6,426.1L269.7,427.5L280.1,434.4L287.3,428.9L289.9,423.1L298.4,417.1L301.5,418.0L303.3,420.7L307.1,421.0L310.3,423.1L317.2,419.8L324.2,420.6L329.3,419.5L334.2,423.3L345.7,423.7L353.0,428.4L362.5,429.0L369.5,434.1L379.1,433.8L379.9,432.4L378.4,427.0L386.2,420.3L388.1,408.7L391.5,405.5L387.8,394.2L381.1,388.7L377.9,381.3L377.4,378.4L380.6,369.8L376.7,360.8Z"/>
+            <path class="geo-region" data-region="guria" data-name-en="Guria" data-name-ka="გურია" d="M399.9,355.5L400.3,347.3L399.1,344.3L400.1,341.8L396.5,333.4L387.0,333.1L383.1,330.6L377.4,329.4L371.3,323.5L366.9,324.8L364.1,321.2L362.9,313.1L360.6,309.9L353.6,309.1L353.2,312.4L348.5,313.1L338.0,309.1L335.4,304.3L336.8,301.7L336.8,296.3L333.3,299.4L323.3,299.5L322.4,295.5L320.3,294.0L313.9,293.9L311.0,290.9L303.4,289.6L298.2,290.8L293.6,288.7L290.3,292.1L277.3,294.2L271.5,293.0L267.9,294.9L271.8,296.8L271.4,298.1L267.9,298.4L267.1,300.6L260.5,303.0L261.6,307.5L268.9,320.8L270.6,340.5L273.9,341.6L283.6,340.8L288.8,343.4L291.7,339.9L294.9,340.5L297.7,342.6L300.4,349.8L310.4,356.2L314.8,357.2L315.7,360.2L317.9,360.0L319.5,355.7L322.3,355.3L326.3,357.2L333.3,356.4L336.5,363.0L341.6,359.1L347.7,359.2L351.6,356.7L356.4,356.5L360.2,351.8L366.2,354.0L367.4,358.3L388.8,362.9L392.3,361.5L392.6,357.9L394.8,354.9L399.9,355.5Z"/>
+            <path class="geo-region" data-region="shida-kartli" data-name-en="Shida Kartli" data-name-ka="შიდა ქართლი" d="M661.3,370.7L659.5,366.5L664.9,354.5L663.7,351.9L661.5,351.0L666.0,347.2L672.6,349.0L673.7,342.9L671.9,337.8L664.4,326.7L662.8,316.2L659.4,312.7L653.9,313.0L651.9,311.5L642.9,310.6L642.1,312.7L637.5,313.9L635.1,317.6L634.0,314.8L635.0,309.1L632.4,308.7L630.3,313.3L627.4,310.3L630.9,302.2L628.5,293.2L632.1,290.1L628.8,285.2L636.4,280.1L639.8,273.3L644.4,269.0L643.2,262.6L639.3,254.4L643.2,248.1L643.3,245.1L637.8,242.1L636.6,232.8L633.6,228.8L635.5,224.9L638.1,224.0L641.0,220.3L641.6,216.3L636.8,213.1L633.4,206.1L630.3,205.0L628.3,206.5L625.0,204.1L626.7,200.2L625.1,198.9L619.4,199.6L617.1,203.7L607.6,202.6L593.8,207.0L586.2,214.9L584.0,214.5L574.1,219.3L573.6,220.9L568.6,221.9L566.9,226.4L564.7,228.2L556.9,229.4L546.0,228.9L541.5,231.3L537.4,231.5L531.8,229.6L531.8,235.8L540.3,234.6L545.3,239.0L551.6,237.0L551.5,242.7L555.3,239.6L557.6,239.8L559.4,241.9L558.0,247.2L556.0,248.8L556.2,252.2L552.6,257.8L548.7,258.3L547.6,260.0L543.3,257.8L543.0,262.1L538.6,264.2L534.4,269.2L534.0,272.6L535.6,276.6L534.0,279.9L535.6,283.3L529.4,293.0L526.9,299.9L521.7,305.0L518.9,305.0L517.9,311.3L515.9,313.6L517.7,316.8L517.0,320.2L508.8,325.9L507.2,328.4L509.9,333.4L515.2,333.7L522.2,338.5L528.1,339.4L529.8,341.4L529.2,344.4L532.9,346.8L532.5,350.2L536.7,353.8L541.7,353.9L543.0,359.2L552.5,363.5L563.1,363.4L572.1,366.2L574.5,367.4L577.3,371.8L585.9,373.7L593.5,372.8L607.1,374.1L617.3,370.8L620.3,373.4L624.3,373.5L627.7,371.7L630.7,372.7L633.0,370.3L636.9,370.1L640.2,366.9L646.3,372.9L649.8,374.5L658.7,373.8L661.3,370.7Z"/>
+            <path class="geo-region" data-region="imereti" data-name-en="Imereti" data-name-ka="იმერეთი" d="M510.9,334.2L507.2,328.4L508.8,325.9L517.0,320.2L517.7,316.8L515.9,313.6L517.9,311.3L518.9,305.0L521.7,305.0L526.9,299.9L529.4,293.0L535.6,283.3L534.0,279.9L535.6,276.6L534.0,272.6L534.4,269.2L538.6,264.2L543.0,262.1L543.3,257.8L547.6,260.0L548.7,258.3L552.6,257.8L556.2,252.2L556.0,248.8L558.0,247.2L559.4,240.9L555.3,239.6L551.5,242.7L551.6,237.0L545.3,239.0L540.3,234.6L535.8,235.9L532.7,235.1L531.7,237.6L530.2,237.8L523.4,236.0L522.8,233.2L520.2,233.4L516.9,236.6L510.9,234.6L506.9,235.1L504.2,233.4L488.7,231.8L480.2,236.7L472.8,245.2L466.5,248.3L462.3,247.2L455.3,249.6L448.0,244.8L441.3,244.8L439.5,240.9L443.9,236.6L435.2,227.9L423.0,223.6L422.0,226.1L417.6,227.5L411.4,222.1L405.2,225.5L403.8,228.3L395.3,229.7L393.0,223.2L394.3,211.3L380.2,214.1L379.0,218.7L374.3,222.0L373.8,226.5L370.6,229.0L367.4,237.3L368.5,241.7L361.4,249.1L344.6,276.4L345.4,287.2L347.2,292.4L344.0,299.0L340.3,298.9L336.8,296.3L336.8,301.7L335.4,304.3L338.0,309.1L348.5,313.1L353.2,312.4L353.6,309.1L360.6,309.9L362.9,313.1L364.1,321.2L366.9,324.8L371.3,323.5L377.4,329.4L383.1,330.6L387.0,333.1L396.5,333.4L400.1,341.8L399.1,344.3L400.3,347.3L399.9,355.5L404.2,358.4L410.6,360.2L418.8,357.3L420.4,354.5L431.0,357.5L435.6,355.7L441.8,359.5L446.6,354.9L459.5,355.8L463.5,354.4L466.9,355.4L469.1,353.2L472.8,353.0L497.8,342.8L501.7,338.7L509.0,336.4L510.9,334.2Z"/>
+            <path class="geo-region" data-region="racha-lechkhumi-and-kvemo-svaneti" data-name-en="Racha-Lechkhumi and Kvemo Svaneti" data-name-ka="რაჭა-ლეჩხუმი და ქვემო სვანეთი" d="M584.0,214.5L569.9,206.3L562.8,205.8L558.8,207.2L557.1,205.8L556.4,202.5L552.8,200.2L553.9,198.0L559.0,195.5L565.8,184.1L565.6,178.5L562.1,175.0L550.3,169.8L549.2,166.7L543.5,167.1L538.9,163.8L537.9,159.8L532.6,154.5L523.7,153.7L517.9,149.9L507.5,148.1L500.1,150.2L496.9,145.2L492.3,145.1L485.9,142.0L478.3,140.7L476.1,136.8L473.1,134.7L471.2,139.1L465.4,140.9L463.2,147.8L458.7,154.4L457.0,153.6L457.6,150.9L456.6,149.8L437.7,151.0L434.9,147.4L427.1,145.4L423.2,142.8L415.7,147.1L406.1,148.0L397.6,143.4L387.3,144.4L377.4,138.6L374.5,138.8L372.8,140.4L374.4,148.4L371.3,147.7L365.8,149.5L361.9,147.8L357.3,155.2L356.5,160.6L359.2,164.5L373.3,172.6L378.4,173.2L386.0,181.2L385.9,184.3L380.2,191.2L383.9,194.6L390.2,205.4L389.8,208.3L395.1,211.9L392.9,218.9L395.3,229.7L403.8,228.3L409.6,222.1L412.1,222.6L417.6,227.5L422.0,226.1L422.4,223.8L423.7,223.7L435.2,227.9L443.0,235.1L443.8,238.0L439.5,240.9L441.3,244.8L448.0,244.8L455.3,249.6L462.3,247.2L466.5,248.3L472.8,245.2L480.2,236.7L488.7,231.8L504.2,233.4L506.9,235.1L510.9,234.6L516.9,236.6L520.2,233.4L522.8,233.2L523.4,236.0L531.7,237.6L531.8,229.6L539.4,231.8L546.0,228.9L556.9,229.4L564.7,228.2L566.9,226.4L568.6,221.9L573.6,220.9L574.1,219.3L584.0,214.5Z"/>
+            <path class="geo-region" data-region="samegrelo-zemo-svaneti" data-name-en="Samegrelo-Zemo Svaneti" data-name-ka="სამეგრელო-ზემო სვანეთი" d="M238.0,240.8L240.1,246.0L245.1,250.5L246.7,254.2L251.5,271.2L251.1,286.6L255.0,297.3L261.6,307.5L260.6,302.1L267.1,300.6L267.9,298.4L272.0,297.6L268.1,294.6L271.5,293.0L277.3,294.2L290.3,292.1L293.6,288.7L298.2,290.8L303.4,289.6L311.0,290.9L313.9,293.9L320.3,294.0L322.4,295.5L323.3,299.5L333.3,299.4L336.8,296.3L340.3,298.9L344.0,299.0L345.7,297.4L347.4,290.9L345.4,287.2L344.6,276.4L361.4,249.1L368.5,241.7L367.4,237.3L370.6,229.0L373.8,226.5L374.3,222.0L379.0,218.7L380.2,214.1L392.4,211.1L389.8,208.3L390.2,205.4L383.9,194.6L380.2,191.2L385.9,184.3L386.0,181.2L378.4,173.2L373.3,172.6L364.4,168.2L359.2,164.5L356.5,160.6L357.3,155.2L360.2,149.2L361.9,147.8L365.8,149.5L371.3,147.7L374.4,148.4L372.8,140.4L374.5,138.8L377.4,138.6L387.3,144.4L397.6,143.4L406.1,148.0L415.7,147.1L423.2,142.8L427.1,145.4L434.9,147.4L437.7,151.0L456.6,149.8L458.0,154.3L460.1,153.5L463.6,146.7L465.4,140.9L471.2,139.1L473.1,134.7L466.0,128.6L460.6,126.7L455.5,122.7L452.9,115.7L456.1,111.3L455.9,109.7L447.2,104.6L440.5,102.9L438.5,98.1L432.7,97.6L430.0,93.2L421.7,94.2L418.6,91.2L413.2,90.7L407.9,93.3L403.6,92.8L402.3,93.9L403.0,99.3L400.7,100.5L394.0,95.9L383.5,93.5L378.8,89.1L370.4,86.2L369.0,84.7L369.3,80.0L366.8,77.7L356.3,79.6L353.9,83.6L345.0,86.4L341.2,86.3L338.9,83.1L336.7,82.4L331.2,84.9L327.9,84.1L322.8,85.5L324.8,94.0L321.4,97.0L311.3,111.5L309.9,116.2L303.5,117.5L294.2,122.4L288.2,122.4L283.2,127.8L284.7,131.2L289.6,134.1L287.4,139.3L289.9,145.4L295.5,147.4L285.3,156.0L289.4,170.7L290.7,171.4L292.9,169.6L295.3,169.8L296.8,171.8L295.7,176.4L289.7,178.6L291.5,184.2L294.4,186.4L293.8,191.4L295.9,196.5L289.1,199.7L280.4,210.6L272.8,216.4L256.0,227.5L251.3,228.1L253.9,236.6L245.4,237.1L238.0,240.8Z"/>
+          </g>
+          <g class="geo-city" transform="translate(722,369)">
+            <circle r="5"/>
+            <text x="10" y="18" data-i18n="proj.tbilisi">Tbilisi</text>
+          </g>
+          <g class="geo-pins" id="geoPins">
+            <g class="pin" data-site="1" data-lat="42.316" data-lon="41.898" transform="translate(289.6,261.4)" tabindex="0">
+              <circle class="pin-pulse" r="14"/><circle class="pin-halo" r="26" fill="url(#pinGlow)"/><circle class="pin-dot" r="10"/><text class="pin-num" y="4">1</text>
+            </g>
+            <g class="pin" data-site="2" data-lat="42.41" data-lon="41.737" transform="translate(266.2,243.0)" tabindex="0">
+              <circle class="pin-pulse" r="14"/><circle class="pin-halo" r="26" fill="url(#pinGlow)"/><circle class="pin-dot" r="10"/><text class="pin-num" y="4">2</text>
+            </g>
+            <g class="pin" data-site="3" data-lat="41.80" data-lon="45.75" transform="translate(847.8,362.5)" tabindex="0">
+              <circle class="pin-pulse" r="14"/><circle class="pin-halo" r="26" fill="url(#pinGlow)"/><circle class="pin-dot" r="10"/><text class="pin-num" y="4">3</text>
+            </g>
+          </g>
+        </svg>
+        <div class="map-tip" id="mapTip" role="status" aria-live="polite"></div>
+        <figcaption class="map-legend">
+          <span><i class="lg-pin"></i> <span data-i18n="proj.legend">Under construction</span></span>
+          <span class="muted" data-i18n="proj.hover">Hover a region or a pin</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
-  <!-- ═══ SETUP TIMELINE ═══ -->
-  <section id="setup">
+  <!-- ═══════════════ PRICING + CALCULATOR ═══════════════ -->
+  <section id="pricing" class="section section-tint">
     <div class="container">
-      <span class="eyebrow"><i class="fa-solid fa-screwdriver-wrench"></i><span data-i18n="setup.eyebrow">Installation</span></span>
-        <h2 data-i18n="setup.h2">Setup in 4 Steps</h2>
-      <div class="steps">
-        <div class="step">
-          <div class="step-icon"><i class="fa-solid fa-box-open"></i></div>
-          <h4 data-i18n="setup.1.h4">1. Deliver</h4>
-          <p data-i18n="setup.1.p">Pre-fabricated modules arrive on site.</p>
+      <header class="sec-head">
+        <span class="eyebrow" data-i18n="price.eyebrow">Pricing</span>
+        <h2 data-i18n="price.h2">Hardware at production price</h2>
+        <p data-i18n-html="price.banner.p">We sell every digester <strong>at production price</strong>, no markup. We earn by collecting and selling your bio-fertilizer and sharing the revenue with you. <strong>You keep 100% of your electricity revenue.</strong></p>
+      </header>
+
+      <div class="seg-switch">
+        <div class="tab-list" role="tablist" aria-label="Pricing view">
+          <button class="tab is-active" role="tab" aria-selected="true"  aria-controls="pp-plans" id="t-plans"><i class="fa-solid fa-tags"></i> <span data-i18n="price.tab.plans">Digesters</span></button>
+          <button class="tab"           role="tab" aria-selected="false" aria-controls="pp-calc"  id="t-calc" tabindex="-1"><i class="fa-solid fa-calculator"></i> <span data-i18n="price.tab.calc">Returns calculator</span></button>
         </div>
-        <div class="step">
-          <div class="step-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
-          <h4 data-i18n="setup.2.h4">2. Connect</h4>
-          <p data-i18n="setup.2.p">Quick-connect pipes & color-coded ports.</p>
+
+        <!-- Plans -->
+        <div class="tab-panel is-active" role="tabpanel" id="pp-plans" aria-labelledby="t-plans">
+          <div class="plans">
+            <article class="plan plan-pop">
+              <div class="plan-head">
+                <h3>BN-108</h3>
+                <span class="pill pill-brand" data-i18n="price.popular">Most popular</span>
+              </div>
+              <div class="plan-price"><span class="price">$35,000</span><span class="price-tag" data-i18n="price.tag">production price</span></div>
+              <ul class="plan-list">
+                <li><i class="fa-solid fa-gauge-high"></i> <span data-i18n="price.li.spec108">Digester tank · generator · gas holder</span></li>
+                <li><i class="fa-solid fa-cow"></i> <span data-i18n="price.li.cap108">Best for farms with ~40 cows (800 kg – 1.4 t manure/day)</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-i18n="price.li.same">Full hardware &amp; monitoring app</span></li>
+                <li><i class="fa-solid fa-bolt"></i> <span data-i18n="price.li.elec">Keep 100% of your electricity revenue</span></li>
+                <li><i class="fa-solid fa-coins"></i> <span data-i18n="price.li.fertearn">Earn a share of fertilizer sales</span></li>
+              </ul>
+              <a href="#contact" class="btn btn-block" data-i18n="price.btn.partner">Partner with us</a>
+            </article>
+
+            <article class="plan">
+              <div class="plan-head">
+                <h3>BN-200</h3>
+                <span class="pill pill-soon" data-i18n="price.soon">Coming soon</span>
+              </div>
+              <div class="plan-price"><span class="price">$45,000</span><span class="price-tag" data-i18n="price.tag">production price</span></div>
+              <ul class="plan-list">
+                <li><i class="fa-solid fa-gauge-high"></i> <span data-i18n="price.li.spec200">Bigger tank and generator, same design</span></li>
+                <li><i class="fa-solid fa-cow"></i> <span data-i18n="price.li.cap200">Best for farms with ~75 cows (1.5 – 2.6 t manure/day)</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-i18n="price.li.same">Full hardware &amp; monitoring app</span></li>
+                <li><i class="fa-solid fa-bolt"></i> <span data-i18n="price.li.elec">Keep 100% of your electricity revenue</span></li>
+                <li><i class="fa-solid fa-flask"></i> <span data-i18n="price.li.proto">Actively prototyping now</span></li>
+              </ul>
+              <a href="#contact" class="btn btn-block btn-outline" data-i18n="price.btn.notify">Reserve early</a>
+            </article>
+
+            <aside class="plan plan-side">
+              <h3 data-i18n="price.side.h">How the model works</h3>
+              <ol class="side-steps">
+                <li data-i18n-html="price.side.1"><b>You buy</b> the digester at production price.</li>
+                <li data-i18n-html="price.side.2"><b>You keep</b> 100% of the electricity it makes.</li>
+                <li data-i18n-html="price.side.3"><b>We collect</b> and sell the bio-fertilizer.</li>
+                <li data-i18n-html="price.side.4"><b>We share</b> the fertilizer revenue with you.</li>
+              </ol>
+              <button type="button" class="btn btn-outline btn-block" data-goto-tab="t-calc"><i class="fa-solid fa-calculator"></i> <span data-i18n="price.side.cta">Calculate my returns</span></button>
+            </aside>
+          </div>
+          <p class="fineprint" data-i18n="price.fine">*Revenue share applies to net revenue from fertilizer sales. You keep 100% of electricity revenue. Exact terms (tenor, metering, service) are finalized during contracting. Bigger farms can run several units.</p>
         </div>
-        <div class="step">
-          <div class="step-icon"><i class="fa-solid fa-gauge-high"></i></div>
-          <h4 data-i18n="setup.3.h4">3. Start Up</h4>
-          <p data-i18n="setup.3.p">Guided commissioning via the app.</p>
-        </div>
-        <div class="step">
-          <div class="step-icon"><i class="fa-solid fa-mobile-screen"></i></div>
-          <h4 data-i18n="setup.4.h4">4. Monitor</h4>
-          <p data-i18n="setup.4.p">Track output, savings, and maintenance.</p>
+
+        <!-- Calculator -->
+        <div class="tab-panel" role="tabpanel" id="pp-calc" aria-labelledby="t-calc" hidden>
+          <div class="calc">
+            <div class="calc-inputs">
+              <div class="field">
+                <span class="lbl" data-i18n="calc.lbl.animal">Animal</span>
+                <div class="segmented" role="group" aria-label="Animal">
+                  <button type="button" class="seg is-active" data-animal="cow"     aria-pressed="true"  data-i18n="calc.btn.cows">Cows</button>
+                  <button type="button" class="seg"           data-animal="buffalo" aria-pressed="false" data-i18n="calc.btn.buffalo">Buffalo</button>
+                  <button type="button" class="seg"           data-animal="pig"     aria-pressed="false" data-i18n="calc.btn.pigs">Pigs</button>
+                  <button type="button" class="seg"           data-animal="mixed"   aria-pressed="false" data-i18n="calc.btn.mixed">Mixed</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="herd" class="lbl"><span data-i18n="calc.lbl.herd">Herd size</span> <output class="lbl-val"><span id="herdOut">100</span> <span data-i18n="calc.unit.animals">animals</span></output></label>
+                <input type="range" id="herd" min="10" max="500" step="5" value="100" />
+              </div>
+              <div class="field">
+                <label for="tariff" class="lbl" data-i18n="calc.lbl.tariff">Electricity price</label>
+                <div class="inline">
+                  <select id="currency" aria-label="Currency">
+                    <option value="GEL" selected>GEL</option>
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                  </select>
+                  <input type="number" id="tariff" min="0" step="0.01" value="0.14" />
+                  <span class="unit" data-i18n="calc.unit.kwh">per kWh</span>
+                </div>
+              </div>
+              <div class="field">
+                <span class="lbl" data-i18n="calc.scenario.lbl">Revenue case</span>
+                <div class="segmented" role="group" aria-label="Revenue case">
+                  <button type="button" class="seg is-active" data-scenario="conservative" aria-pressed="true"  data-i18n="calc.scenario.cons">Conservative</button>
+                  <button type="button" class="seg"           data-scenario="upside"       aria-pressed="false" data-i18n="calc.scenario.up">+ Upside</button>
+                </div>
+                <small class="hint" data-i18n="calc.scenario.hint">Conservative counts electricity and solid fertilizer only. Upside adds liquid digestate and carbon credits, assuming you sell everything you produce.</small>
+              </div>
+              <div class="calc-reco substat" >
+                <b id="recoModel">–</b>
+                <small id="recoHint" data-i18n="calc.reco.hint">Sized from your herd.</small>
+              </div>
+            </div>
+
+            <div class="calc-results" id="calcResults2">
+              <div class="calc-big">
+                <span class="lbl" data-i18n="calc.hero.income">Estimated yearly net income</span>
+                <div class="big-num"><span class="cur" id="totalCur">GEL</span> <span id="totalOut">0</span></div>
+                <small id="netBreakdown">&nbsp;</small>
+              </div>
+              <div class="calc-pair">
+                <div><span class="lbl" data-i18n="calc.hero.payback">Pays for itself in</span><b id="paybackOut">–</b></div>
+                <div><span class="lbl" data-i18n="calc.hero.lifetime">15-year net value</span><b><span class="cur" id="lifeCur">GEL</span> <span id="lifeOut">0</span></b></div>
+              </div>
+
+              <ul class="streams">
+                <li class="stream stream-elec"><span class="stream-name" data-i18n="calc.stream.elec">Electricity</span><span class="stream-val"><span id="elecOut">0</span> <span data-cur>GEL</span></span><span class="stream-bar"><i id="elecBar"></i></span></li>
+                <li class="stream stream-solid"><span class="stream-name" data-i18n="calc.stream.solid">Solid fertilizer</span><span class="stream-val"><span id="solidOut">0</span> <span data-cur>GEL</span></span><span class="stream-bar"><i id="solidBar"></i></span></li>
+                <li class="stream stream-liquid is-upside"><span class="stream-name"><span data-i18n="calc.stream.liquid">Liquid digestate</span> <small class="up-tag" data-i18n="calc.stream.upside">upside</small></span><span class="stream-val"><span id="liquidOut">0</span> <span data-cur>GEL</span></span><span class="stream-bar"><i id="liquidBar"></i></span></li>
+                <li class="stream stream-carbon is-upside"><span class="stream-name"><span data-i18n="calc.stream.carbon">Carbon credits</span> <small class="up-tag" data-i18n="calc.stream.upside">upside</small></span><span class="stream-val"><span id="carbonOut">0</span> <span data-cur>GEL</span></span><span class="stream-bar"><i id="carbonBar"></i></span></li>
+              </ul>
+
+              <div class="calc-mini">
+                <div><b><span id="biogasOut">0</span> m³</b><small data-i18n="calc.res.biogas">Daily biogas</small></div>
+                <div><b><span id="kwhOut">0</span> kWh</b><small data-i18n="calc.res.elec">Daily electricity (net)</small></div>
+                <div><b><span id="solidKgOut">0</span> kg</b><small data-i18n="calc.res.solid">Daily solid fertilizer</small></div>
+                <div><b><span id="liquidLOut">0</span> L</b><small data-i18n="calc.res.liquid">Daily liquid digestate</small></div>
+                <div><b><span id="opexOut">0</span> <span id="opexCur">GEL</span></b><small data-i18n="calc.res.opex">Running costs / yr</small></div>
+              </div>
+
+              <div class="calc-actions">
+                <button type="button" class="btn btn-outline btn-sm" id="calcCopyBtn"><i class="fa-solid fa-copy"></i> <span id="calcCopyLbl" data-i18n="calc.copy">Copy my estimate</span></button>
+                <a href="#contact" class="btn btn-sm" data-i18n="calc.cta">Talk to us</a>
+              </div>
+            </div>
+          </div>
+
+          <details id="advancedBox" class="advanced">
+            <summary data-i18n="calc.adv.summary">Advanced assumptions (for engineers)</summary>
+            <form class="adv-grid" id="advForm" onsubmit="return false">
+              <div class="calc-field"><label for="manure" data-i18n="calc.adv.m.lbl">Manure per animal (kg/day)</label><input type="number" id="manure" min="0" step="0.1" value="20" /><small data-i18n="calc.adv.m.small">Collectable (barn-captured): ~15–25</small></div>
+              <div class="calc-field"><label for="ts" data-i18n="calc.adv.ts.lbl">Manure total solids TS (%)</label><input type="number" id="ts" min="1" max="100" step="0.5" value="25" /><small data-i18n="calc.adv.ts.small">Fresh cattle manure: ~20–28%</small></div>
+              <div class="calc-field"><label for="vs" data-i18n="calc.adv.vs.lbl">Volatile solids VS (% of TS)</label><input type="number" id="vs" min="1" max="100" step="1" value="80" /><small data-i18n="calc.adv.vs.small">The digestible fraction of the solids.</small></div>
+              <div class="calc-field"><label for="ch4Yield" data-i18n="calc.adv.cy.lbl">CH₄ yield (L per kg VS)</label><input type="number" id="ch4Yield" min="0" step="5" value="225" /><small data-i18n="calc.adv.cy.small">Mesophilic cattle manure: ~200–250</small></div>
+              <div class="calc-field"><label for="ch4Share" data-i18n="calc.adv.cs.lbl">CH₄ share of biogas (%)</label><input type="number" id="ch4Share" min="1" max="100" step="1" value="58" /><small data-i18n="calc.adv.cs.small">Rest is mostly CO₂. Sets biogas volume.</small></div>
+              <div class="calc-field"><label for="gensetEff" data-i18n="calc.adv.ge.lbl">Genset efficiency (%)</label><input type="number" id="gensetEff" min="1" max="100" step="1" value="38" /><small data-i18n="calc.adv.ge.small">Generator, electrical output only.</small></div>
+              <div class="calc-field"><label for="parasitic" data-i18n="calc.adv.pl.lbl">Parasitic load (%)</label><input type="number" id="parasitic" min="0" max="90" step="1" value="10" /><small data-i18n="calc.adv.pl.small">Pumps, mixing, heating, controls.</small></div>
+              <div class="calc-field"><label for="hrt" data-i18n="calc.adv.hrt.lbl">Retention time HRT (days)</label><input type="number" id="hrt" min="5" step="1" value="25" /><small data-i18n="calc.adv.hrt.small">Lower HRT = more throughput, less gas.</small></div>
+              <div class="calc-field"><label for="solidPrice" data-i18n="calc.adv.sp.lbl">Solid fertilizer price (per kg)</label><input type="number" id="solidPrice" min="0" step="0.01" value="0.89" /><small data-i18n="calc.adv.sp.small">0.89 GEL/kg in our model.</small></div>
+              <div class="calc-field"><label for="liquidPrice" data-i18n="calc.adv.lp.lbl">Liquid digestate price (per L)</label><input type="number" id="liquidPrice" min="0" step="0.01" value="0.04" /><small data-i18n="calc.adv.lp.small">0.04 GEL/L. Upside case only.</small></div>
+              <div class="calc-field"><label for="carbonPrice" data-i18n="calc.adv.cp.lbl">Carbon credit price (per tonne CO₂e)</label><input type="number" id="carbonPrice" min="0" step="0.5" value="26.3" /><small data-i18n="calc.adv.cp.small">≈ $10/t. Upside case only.</small></div>
+              <div class="calc-field"><label for="opDays" data-i18n="calc.adv.od.lbl">Operating days per year</label><input type="number" id="opDays" min="1" max="365" step="1" value="330" /><small data-i18n="calc.adv.od.small">330 leaves room for service downtime.</small></div>
+            </form>
+            <div class="adv-derived" id="advDerived"></div>
+          </details>
+          <p class="fineprint" data-i18n="calc.note">*Estimate from our techno-economic model for the BN-108 ($35,000). Output is capped by what one unit can physically digest; extra herd adds units, not free gas. Real results depend on diet, temperature, retention time and engine condition.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══ HOW IT WORKS — REDESIGNED ═══ -->
-  <section id="how-it-works">
-    <div class="container hiw-container">
-
-      <div class="hiw-header">
-        <span class="hiw-badge"><i class="fa-solid fa-circle-nodes"></i> <span data-i18n="hiw.badge">The Process</span></span>
-        <h2 data-i18n="hiw.h2">How Does It Work?</h2>
-        <p class="hiw-sub" data-i18n="hiw.sub">From farm waste to clean energy in three simple stages.</p>
-      </div>
-
-      <div class="hiw-flow">
-
-        <!-- Step 1 -->
-        <div class="hiw-step" data-step="1">
-          <div class="hiw-step-inner">
-            <div class="hiw-step-num">01</div>
-            <div class="hiw-image-wrap">
-              <div class="hiw-icon-badge hiw-icon-waste">
-                <i class="fa-solid fa-cow"></i>
-              </div>
-              <img src="Images/Cow - Poop.png" alt="Manure from cows" class="hiw-img" loading="lazy"/>
-            </div>
-            <div class="hiw-step-body">
-              <h3 data-i18n="hiw.s1.h3">Organic Waste Input</h3>
-              <p data-i18n="hiw.s1.p">Manure and food waste collected daily from your livestock</p>
-              <div class="hiw-stat-row">
-                <span class="hiw-stat"><i class="fa-solid fa-weight-scale"></i> <span data-i18n="hiw.s1.stat">20–30 kg/animal/day</span></span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Arrow 1 -->
-        <div class="hiw-arrow-wrap" aria-hidden="true">
-          <div class="hiw-arrow">
-            <svg viewBox="0 0 80 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path class="hiw-arrow-path" d="M2 12 H70" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round"/>
-              <path d="M62 5 L76 12 L62 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-            </svg>
-          </div>
-          <span class="hiw-arrow-label" data-i18n="hiw.arrow1">feeds into</span>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="hiw-step hiw-step-center" data-step="2">
-          <div class="hiw-step-inner">
-            <div class="hiw-step-num">02</div>
-            <div class="hiw-image-wrap">
-              <div class="hiw-icon-badge hiw-icon-digester">
-                <i class="fa-solid fa-droplet"></i>
-              </div>
-              <img src="Images/DigesterV2.png" alt="BioNova Digester" class="hiw-img hiw-img-digester" loading="lazy"/>
-            </div>
-            <div class="hiw-step-body">
-              <h3 data-i18n="hiw.s2.h3">BioNova Digester</h3>
-              <p data-i18n="hiw.s2.p">Smart anaerobic digestion installed directly on your farm, which converts waste into energy. Monitored 24/7 via our app</p>
-              <div class="hiw-stat-row">
-                <span class="hiw-stat"><i class="fa-solid fa-gauge-high"></i> <span data-i18n="hiw.s2.stat1">BN-108, 108 m³ capacity</span></span>
-                <span class="hiw-stat"><i class="fa-solid fa-mobile-screen"></i> <span data-i18n="hiw.s2.stat2">IoT monitored</span></span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Arrow 2 -->
-        <div class="hiw-arrow-wrap" aria-hidden="true">
-          <div class="hiw-arrow">
-            <svg viewBox="0 0 80 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path class="hiw-arrow-path" d="M2 12 H70" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round"/>
-              <path d="M62 5 L76 12 L62 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-            </svg>
-          </div>
-          <span class="hiw-arrow-label" data-i18n="hiw.arrow2">produces</span>
-        </div>
-
-        <!-- Step 3 — split outputs -->
-        <div class="hiw-step hiw-step-outputs" data-step="3">
-
-          <div class="hiw-outputs-grid">
-
-            <div class="hiw-output-card hiw-output-energy">
-              <div class="hiw-output-icon"><i class="fa-solid fa-bolt"></i></div>
-              <div class="hiw-output-img-wrap">
-                <img src="Images/Electricity.png" alt="Electricity output" class="hiw-output-img" loading="lazy"/>
-              </div>
-              <h4 data-i18n="hiw.out.elec">Gas & Electricity</h4>
-            </div>
-
-            <div class="hiw-output-card hiw-output-fertilizer">
-              <div class="hiw-output-icon"><i class="fa-solid fa-seedling"></i></div>
-              <div class="hiw-output-img-wrap hiw-output-img-placeholder">
-                <i class="fa-solid fa-flask hiw-fert-icon"></i>
-              </div>
-              <h4 data-i18n="hiw.out.fert">Bio-Fertilizer</h4>
-            </div>
-
-          </div>
-          <div class="hiw-step-body hiw-outputs-body">
-            <h3 data-i18n="hiw.out.h3">3 Revenue Streams</h3>
-            <p data-i18n-html="hiw.out.p">Every unit generates clean energy <em>and</em> high-value liquid fertilizer simultaneously</p>
-          </div>
-        </div>
-
-      </div><!-- /.hiw-flow -->
-
-    </div>
-  </section>
-
-  <!-- ═══ PRICING ═══ -->
-  <section id="pricing" aria-label="Pricing">
+  <!-- ═══════════════ RECOGNITION (wins, press, partners, carbon) ═══════════════ -->
+  <section id="impact" class="section">
     <div class="container">
-      <span class="eyebrow"><i class="fa-solid fa-tags"></i><span data-i18n="price.eyebrow">Plans</span></span>
-        <h2 data-i18n="price.h2">Pricing</h2>
-      <p class="pricing-sub" data-i18n="price.sub">Hardware at production price. We earn when you earn, not before.</p>
-
-      <div class="pricing-banner">
-        <div class="pricing-banner-icon"><i class="fa-solid fa-handshake"></i></div>
-        <div class="pricing-banner-text">
-          <h3 data-i18n="price.banner.h3">Revenue-Sharing Model</h3>
-          <p data-i18n-html="price.banner.p">We sell every digester <strong>at production price</strong>, no markup. Our income comes from collecting and selling your bio-fertilizer, then sharing the revenue with you. <strong>You keep 100% of your electricity revenue.</strong></p>
+      <header class="sec-head sec-head-row">
+        <div>
+          <span class="eyebrow" data-i18n="ach.eyebrow">Recognition</span>
+          <h2 data-i18n="ach.h2">Wins, grants &amp; press</h2>
         </div>
-      </div>
+        <ul class="impact-stats">
+          <li><b class="count" data-count="15">15</b><span data-i18n="ach.stat.awards">awards &amp; recognitions</span></li>
+          <li><b class="count" data-count="8">8</b><span data-i18n="ach.stat.countries">countries</span></li>
+          <li><b class="count" data-prefix="$" data-count="180" data-suffix="K+">$180K+</b><span data-i18n="ach.stat.secured">secured in grants</span></li>
+        </ul>
+      </header>
 
-      <div class="pricing-grid">
-        <article class="plan partner-plan popular">
-          <div class="plan-title"><h4>BN-108 Digester</h4><span class="pill" data-i18n="price.popular">Most popular</span></div>
-          <div class="price-line"><span class="price">$27,000</span><span class="price-tag" data-i18n="price.tag">production price</span></div>
-          <ul class="plan-list">
-            <li><i class="fa-solid fa-gauge-high"></i> <span data-i18n="price.li.spec108">108 m³ tank · 15 kW genset · 30 m³ gas holder</span></li>
-            <li><i class="fa-solid fa-cow"></i> <span data-i18n="price.li.cap108">Digests 1.42 t manure/day, about 70 cows</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="price.li.same">Full hardware &amp; monitoring app</span></li>
-            <li><i class="fa-solid fa-bolt"></i> <span data-i18n="price.li.elec15">Keep 100% of your electricity revenue</span></li>
-            <li><i class="fa-solid fa-seedling"></i> <span data-i18n="price.li.fert45">We collect &amp; sell your bio-fertilizer</span></li>
-            <li><i class="fa-solid fa-coins"></i> <span data-i18n="price.li.fertearn">Earn a share of fertilizer sales</span></li>
-          </ul>
-          <a href="#contact" class="btn plan-btn" data-i18n="price.btn.partner">Partner with us</a>
-        </article>
-        <article class="plan partner-plan plan-coming-soon">
-          <div class="coming-soon-ribbon"><i class="fa-solid fa-flask"></i> <span data-i18n="price.indev">In Development</span></div>
-          <div class="plan-title"><h4>BN-200 Digester</h4><span class="pill pill-muted" data-i18n="price.soon">Coming Soon</span></div>
-          <div class="price-line">
-            <span class="price price-tbd" data-i18n="price.quote">Custom quote</span>
-            <span class="price-est-label" data-i18n="price.est">estimated</span>
-          </div>
-          <ul class="plan-list plan-list-muted">
-            <li><i class="fa-solid fa-gauge-high"></i> <span data-i18n="price.li.spec200">200 m³ tank, same architecture, scaled up</span></li>
-            <li><i class="fa-solid fa-cow"></i> <span data-i18n="price.li.cap200">Digests ~2.62 t manure/day, about 130 cows</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="price.li.same">Full hardware &amp; monitoring app</span></li>
-            <li><i class="fa-solid fa-bolt"></i> <span data-i18n="price.li.elec15">Keep 100% of your electricity revenue</span></li>
-            <li><i class="fa-solid fa-seedling"></i> <span data-i18n="price.li.fert45">We collect &amp; sell your bio-fertilizer</span></li>
-            <li><i class="fa-solid fa-coins"></i> <span data-i18n="price.li.fertearn">Earn a share of fertilizer sales</span></li>
-            <li><i class="fa-solid fa-flask"></i> <span data-i18n="price.li.proto">Actively prototyping now</span></li>
-          </ul>
-          <a href="#contact" class="btn plan-btn plan-btn-outline" data-i18n="price.btn.notify">Notify me</a>
-        </article>
-      </div>
-
-      <p class="fineprint" data-i18n="price.fine">*Revenue share applies to net revenue from fertilizer sales. You keep 100% of electricity revenue. Exact terms (tenor, metering, service) are finalized during contracting.</p>
-
-      <div class="pricing-roadmap-hint">
-        <i class="fa-solid fa-road"></i>
-        <span data-i18n-html="price.roadmap">We're scaling up. The BN-200 is currently in active prototyping, <a href="#contact">get in touch</a> to stay updated or discuss larger custom installations. Bigger farms can also run several BN-108 units today.</span>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ═══ SAVINGS CALCULATOR ═══ -->
-  <section id="calculator" aria-label="Savings estimator">
-    <div class="container">
-      <span class="eyebrow"><i class="fa-solid fa-calculator"></i><span data-i18n="calc.eyebrow">ROI Estimator</span></span>
-        <h2 data-i18n="calc.h2">Estimate Your Returns</h2>
-      <p class="calc-desc" data-i18n-html="calc.desc">Pick your herd size and tariff. We size the BN-108 units your farm needs and show what they earn. (<a href="#" id="toggleAdvancedLink">Advanced</a> for engineers.)</p>
-
-      <div class="simple-grid" id="simpleGrid">
-        <div class="simple-card">
-          <label class="lbl" data-i18n="calc.lbl.animal">Animal</label>
-          <div class="segmented" role="tablist" aria-label="Animal selector">
-            <button class="seg is-active" data-animal="cow"     role="tab" aria-selected="true"  data-i18n="calc.btn.cows">Cows</button>
-            <button class="seg"           data-animal="buffalo" role="tab" aria-selected="false" data-i18n="calc.btn.buffalo">Buffalo</button>
-            <button class="seg"           data-animal="pig"     role="tab" aria-selected="false" data-i18n="calc.btn.pigs">Pigs</button>
-            <button class="seg"           data-animal="mixed"   role="tab" aria-selected="false" data-i18n="calc.btn.mixed">Mixed</button>
-          </div>
-          <small class="hint" data-i18n="calc.hint.animal">We load typical manure & gas yields per animal.</small>
+      <!-- Spotlight -->
+      <article class="spotlight" id="achSpotlight">
+        <div class="spot-media">
+          <img src="Images/ECO-WinFlag.jpeg" alt="BioNova announced winner at the Blueing the Black Sea finale in Chișinău" loading="lazy"/>
         </div>
-        <div class="simple-card">
-          <label for="herd" class="lbl" data-i18n="calc.lbl.herd">Herd size</label>
-          <input type="range" id="herd" min="10" max="500" step="5" value="100" />
-          <div class="range-readout"><span id="herdOut">100</span> <span data-i18n="calc.unit.animals">animals</span></div>
-          <small class="hint" data-i18n="calc.hint.herd">Drag to match your farm.</small>
-        </div>
-        <div class="simple-card">
-          <label for="tariff" class="lbl" data-i18n="calc.lbl.tariff">Electricity price</label>
-          <div class="inline">
-            <select id="currency">
-              <option value="GEL" selected>GEL</option>
-              <option value="USD">USD</option>
-              <option value="EUR">EUR</option>
-            </select>
-            <input type="number" id="tariff" min="0" step="0.01" value="0.14" />
-            <span class="unit" data-i18n="calc.unit.kwh">per kWh</span>
-          </div>
-          <small class="hint" data-i18n="calc.hint.tariff">Use your grid tariff or PPA price.</small>
-        </div>
-      </div>
-
-      <!-- Scenario: conservative by default; upside adds liquid digestate + carbon -->
-      <div class="calc-scenario" id="calcScenario">
-        <div class="calc-scenario-head">
-          <span class="calc-scenario-lbl" data-i18n="calc.scenario.lbl">Revenue case</span>
-          <div class="segmented" role="tablist" aria-label="Revenue scenario">
-            <button class="seg is-active" data-scenario="conservative" role="tab" aria-selected="true"  data-i18n="calc.scenario.cons">Conservative</button>
-            <button class="seg"           data-scenario="upside"       role="tab" aria-selected="false" data-i18n="calc.scenario.up">Conservative + upside</button>
-          </div>
-        </div>
-        <small class="hint" data-i18n="calc.scenario.hint">Conservative counts electricity and solid fertilizer only. Upside adds liquid digestate and carbon credits, both assume you sell everything you produce.</small>
-      </div>
-
-      <div class="calc-results" id="calcResults2">
-
-        <!-- Hero income numbers -->
-        <div class="calc-hero">
-          <div class="calc-hero-card calc-hero-main">
-            <h4 data-i18n="calc.hero.income">Your estimated yearly net income</h4>
-            <div class="calc-hero-num"><span class="cur" id="totalCur">USD</span> <span id="totalOut">0</span></div>
-            <small class="calc-hero-sub" id="netBreakdown">&nbsp;</small>
-          </div>
-          <div class="calc-hero-card">
-            <h4 data-i18n="calc.hero.payback">Pays for itself in</h4>
-            <div class="calc-hero-num small"><span id="paybackOut">–</span></div>
-            <small class="calc-hero-sub" data-i18n="calc.hero.payback.sub">Combined income vs. upfront price.</small>
-          </div>
-          <div class="calc-hero-card">
-            <h4 data-i18n="calc.hero.lifetime">15-year net value</h4>
-            <div class="calc-hero-num small"><span class="cur" id="lifeCur">USD</span> <span id="lifeOut">0</span></div>
-            <small class="calc-hero-sub" data-i18n="calc.hero.lifetime.sub">After paying back the unit.</small>
-          </div>
-        </div>
-
-        <!-- Revenue streams: donut + animated bars -->
-        <div class="calc-streams">
-          <div class="calc-donut-wrap">
-            <div class="calc-donut" id="calcDonut">
-              <div class="calc-donut-center">
-                <span id="donutMain" class="calc-donut-main">0%</span>
-                <span class="calc-donut-sub" data-i18n="calc.donut.sub">from energy</span>
-              </div>
-            </div>
-            <span class="calc-streams-title" data-i18n="calc.streams.title">Revenue streams</span>
-          </div>
-          <ul class="calc-stream-list">
-            <li class="stream stream-elec">
-              <div class="stream-top">
-                <span class="stream-dot"></span>
-                <span class="stream-name" data-i18n="calc.stream.elec">Electricity</span>
-                <span class="stream-tag stream-tag-keep" data-i18n="calc.stream.base">counted in base case</span>
-                <span class="stream-val"><span id="elecOut">0</span> <span class="stream-cur" data-cur>USD</span>/yr</span>
-              </div>
-              <div class="stream-bar"><i id="elecBar"></i></div>
-            </li>
-            <li class="stream stream-solid">
-              <div class="stream-top">
-                <span class="stream-dot"></span>
-                <span class="stream-name" data-i18n="calc.stream.solid">Solid fertilizer</span>
-                <span class="stream-tag stream-tag-keep" data-i18n="calc.stream.base">counted in base case</span>
-                <span class="stream-val"><span id="solidOut">0</span> <span class="stream-cur" data-cur>USD</span>/yr</span>
-              </div>
-              <div class="stream-bar"><i id="solidBar"></i></div>
-            </li>
-            <li class="stream stream-liquid is-upside">
-              <div class="stream-top">
-                <span class="stream-dot"></span>
-                <span class="stream-name" data-i18n="calc.stream.liquid">Liquid digestate</span>
-                <span class="stream-tag stream-tag-up" data-i18n="calc.stream.upside">upside</span>
-                <span class="stream-val"><span id="liquidOut">0</span> <span class="stream-cur" data-cur>USD</span>/yr</span>
-              </div>
-              <div class="stream-bar"><i id="liquidBar"></i></div>
-            </li>
-            <li class="stream stream-carbon is-upside">
-              <div class="stream-top">
-                <span class="stream-dot"></span>
-                <span class="stream-name" data-i18n="calc.stream.carbon">Carbon credits</span>
-                <span class="stream-tag stream-tag-up" data-i18n="calc.stream.upside">upside</span>
-                <span class="stream-val"><span id="carbonOut">0</span> <span class="stream-cur" data-cur>USD</span>/yr</span>
-              </div>
-              <div class="stream-bar"><i id="carbonBar"></i></div>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Secondary stat strip -->
-        <div class="calc-substrip">
-          <div class="substat"><span class="substat-num"><span id="biogasOut">0</span> <span class="substat-u">m³</span></span><span class="substat-lbl" data-i18n="calc.res.biogas">Daily biogas</span></div>
-          <div class="substat"><span class="substat-num"><span id="kwhOut">0</span> <span class="substat-u">kWh</span></span><span class="substat-lbl" data-i18n="calc.res.elec">Daily electricity (net)</span></div>
-          <div class="substat"><span class="substat-num"><span id="solidKgOut">0</span> <span class="substat-u">kg</span></span><span class="substat-lbl" data-i18n="calc.res.solid">Daily solid fertilizer</span></div>
-          <div class="substat"><span class="substat-num"><span id="liquidLOut">0</span> <span class="substat-u">L</span></span><span class="substat-lbl" data-i18n="calc.res.liquid">Daily liquid digestate</span></div>
-          <div class="substat"><span class="substat-num"><span id="opexOut">0</span> <span class="substat-u" id="opexCur">USD</span></span><span class="substat-lbl" data-i18n="calc.res.opex">Running costs / yr</span></div>
-          <div class="substat substat-reco"><span class="substat-num" id="recoModel">–</span><span class="substat-lbl" id="recoHint" data-i18n="calc.reco.hint">Sized from your herd.</span></div>
-        </div>
-
-        <div class="calc-cta-row">
-          <button type="button" class="btn calc-copy-btn" id="calcCopyBtn"><i class="fa-solid fa-copy"></i> <span id="calcCopyLbl" data-i18n="calc.copy">Copy my estimate</span></button>
-          <a href="#contact" class="btn btn-outline" data-i18n="calc.cta">Talk to us</a>
-        </div>
-      </div>
-
-      <details id="advancedBox" class="advanced">
-        <summary data-i18n="calc.adv.summary">Advanced assumptions</summary>
-        <form class="adv-grid" id="advForm">
-          <div class="calc-field"><label for="manure" data-i18n="calc.adv.m.lbl">Manure per animal (kg/day)</label><input type="number" id="manure" min="0" step="0.1" value="20" /><small data-i18n="calc.adv.m.small">Collectable (barn-captured): ~15–25</small></div>
-          <div class="calc-field"><label for="ts" data-i18n="calc.adv.ts.lbl">Manure total solids TS (%)</label><input type="number" id="ts" min="1" max="100" step="0.5" value="25" /><small data-i18n="calc.adv.ts.small">Fresh cattle manure: ~20–28%</small></div>
-          <div class="calc-field"><label for="vs" data-i18n="calc.adv.vs.lbl">Volatile solids VS (% of TS)</label><input type="number" id="vs" min="1" max="100" step="1" value="80" /><small data-i18n="calc.adv.vs.small">The digestible fraction of the solids.</small></div>
-          <div class="calc-field"><label for="ch4Yield" data-i18n="calc.adv.cy.lbl">CH₄ yield (L per kg VS)</label><input type="number" id="ch4Yield" min="0" step="5" value="225" /><small data-i18n="calc.adv.cy.small">Mesophilic cattle manure: ~200–250</small></div>
-          <div class="calc-field"><label for="ch4Share" data-i18n="calc.adv.cs.lbl">CH₄ share of biogas (%)</label><input type="number" id="ch4Share" min="1" max="100" step="1" value="58" /><small data-i18n="calc.adv.cs.small">Rest is mostly CO₂. Sets biogas volume.</small></div>
-          <div class="calc-field"><label for="gensetEff" data-i18n="calc.adv.ge.lbl">Genset efficiency (%)</label><input type="number" id="gensetEff" min="1" max="100" step="1" value="38" /><small data-i18n="calc.adv.ge.small">15 kW CHP unit, electrical only.</small></div>
-          <div class="calc-field"><label for="parasitic" data-i18n="calc.adv.pl.lbl">Parasitic load (%)</label><input type="number" id="parasitic" min="0" max="90" step="1" value="10" /><small data-i18n="calc.adv.pl.small">Pumps, mixing, heating, controls.</small></div>
-          <div class="calc-field"><label for="hrt" data-i18n="calc.adv.hrt.lbl">Retention time HRT (days)</label><input type="number" id="hrt" min="5" step="1" value="25" /><small data-i18n="calc.adv.hrt.small">Lower HRT = more throughput, less gas.</small></div>
-          <div class="calc-field"><label for="solidPrice" data-i18n="calc.adv.sp.lbl">Solid fertilizer price (per kg)</label><input type="number" id="solidPrice" min="0" step="0.01" value="0.89" /><small data-i18n="calc.adv.sp.small">0.89 GEL/kg in our model.</small></div>
-          <div class="calc-field"><label for="liquidPrice" data-i18n="calc.adv.lp.lbl">Liquid digestate price (per L)</label><input type="number" id="liquidPrice" min="0" step="0.01" value="0.04" /><small data-i18n="calc.adv.lp.small">0.04 GEL/L. Upside case only.</small></div>
-          <div class="calc-field"><label for="carbonPrice" data-i18n="calc.adv.cp.lbl">Carbon credit price (per tonne CO₂e)</label><input type="number" id="carbonPrice" min="0" step="0.5" value="26.3" /><small data-i18n="calc.adv.cp.small">≈ $10/t. Upside case only.</small></div>
-          <div class="calc-field"><label for="opDays" data-i18n="calc.adv.od.lbl">Operating days per year</label><input type="number" id="opDays" min="1" max="365" step="1" value="330" /><small data-i18n="calc.adv.od.small">330 leaves room for service downtime.</small></div>
-        </form>
-        <div class="adv-derived" id="advDerived"></div>
-      </details>
-      <p class="calc-note" data-i18n="calc.note">*Estimate from our techno-economic model for the BN-108 (108 m³ tank, 15 kW genset). Output is capped by what one unit can physically digest, extra herd adds units, not free gas. Real results depend on diet, temperature, retention time and engine condition.</p>
-    </div>
-  </section>
-
-  <!-- CARBON OFFSETTING -->
-  <section id="carbon-credits" aria-label="Carbon offsetting certificates">
-    <div class="container">
-      <div class="coming-soon-badge"><i class="fa-solid fa-rocket"></i> <span data-i18n="carbon.badge">Future Plan</span></div>
-      <h2 data-i18n="carbon.h2">Show Your Sustainability Commitment</h2>
-      <p class="carbon-subtitle" data-i18n="carbon.sub">Offset your carbon footprint with verified carbon credits. Every tonne you offset supports clean energy projects and helps fight climate change.</p>
-
-      <div class="carbon-cards-grid">
-        <div class="carbon-card">
-          <div class="carbon-card-visual">
-            <div class="carbon-card-accent yellow"></div>
-            <div class="carbon-card-image"><img src="Images/OffsetYourCarRides.png" alt="Car carbon offset" /></div>
-            <div class="carbon-certificate">
-              <div class="cert-logo"><img src="Images/bionova-logo.png" alt="BioNova" /><span>BioNova</span></div>
-              <div class="cert-title">Carbon Offsetting<br><strong>Certificate</strong></div>
-              <div class="cert-amount">1<span class="cert-unit">Tonne</span></div>
-              <div class="cert-standard">Verified according to the<br><strong>Gold Standard</strong><i class="fa-solid fa-certificate"></i></div>
-            </div>
-          </div>
-          <div class="carbon-card-content"><h3 data-i18n="carbon.car">Offset your Car rides</h3><div class="carbon-card-footer"><button class="carbon-btn" data-i18n="carbon.buy">Buy now</button><span class="carbon-price">$30</span></div></div>
-        </div>
-
-        <div class="carbon-card">
-          <div class="carbon-card-visual">
-            <div class="carbon-card-accent teal"></div>
-            <div class="carbon-card-image"><img src="Images/OffsetYourFlights.png" alt="Flight carbon offset" /></div>
-            <div class="carbon-certificate">
-              <div class="cert-logo"><img src="Images/bionova-logo.png" alt="BioNova" /><span>BioNova</span></div>
-              <div class="cert-title">Carbon Offsetting<br><strong>Certificate</strong></div>
-              <div class="cert-amount">1<span class="cert-unit">Tonne</span></div>
-              <div class="cert-standard">Verified according to the<br><strong>Gold Standard</strong><i class="fa-solid fa-certificate"></i></div>
-            </div>
-          </div>
-          <div class="carbon-card-content"><h3 data-i18n="carbon.flight">Offset your Flights</h3><div class="carbon-card-footer"><button class="carbon-btn" data-i18n="carbon.buy">Buy now</button><span class="carbon-price">$30</span></div></div>
-        </div>
-
-        <div class="carbon-card">
-          <div class="carbon-card-visual">
-            <div class="carbon-card-accent blue"></div>
-            <div class="carbon-card-image"><img src="Images/OffsetYourElectricity.png" alt="Electricity carbon offset" /></div>
-            <div class="carbon-certificate">
-              <div class="cert-logo"><img src="Images/bionova-logo.png" alt="BioNova" /><span>BioNova</span></div>
-              <div class="cert-title">Carbon Offsetting<br><strong>Certificate</strong></div>
-              <div class="cert-amount">1<span class="cert-unit">Tonne</span></div>
-              <div class="cert-standard">Verified according to the<br><strong>Gold Standard</strong><i class="fa-solid fa-certificate"></i></div>
-            </div>
-          </div>
-          <div class="carbon-card-content"><h3 data-i18n="carbon.elec">Offset your Electricity</h3><div class="carbon-card-footer"><button class="carbon-btn" data-i18n="carbon.buy">Buy now</button><span class="carbon-price">$30</span></div></div>
-        </div>
-      </div>
-
-      <div class="carbon-info-box">
-        <p><i class="fa-solid fa-info-circle"></i> <strong>How it works:</strong> Purchase verified carbon credits to offset your emissions. Each credit represents one tonne of CO₂ reduced or removed from the atmosphere through our biogas projects.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ACHIEVEMENTS -->
-  <section id="achievements">
-    <div class="container">
-      <span class="eyebrow"><i class="fa-solid fa-trophy"></i><span data-i18n="ach.eyebrow">Recognition</span></span>
-        <h2 data-i18n-html="ach.h2">Our Wins &amp; Awards</h2>
-      <p class="ach-sub" data-i18n="ach.sub">Click any award to see the story.</p>
-
-      <!-- ★ SPOTLIGHT — Blueing the Black Sea $100,000 Grand Prize ★ -->
-      <div class="ach-spotlight" id="achSpotlight">
-        <div class="ach-spot-content">
-          <span class="ach-spot-tag"><i class="fa-solid fa-trophy"></i> <span data-i18n="ach.spot.tag">Biggest win yet · 2026</span></span>
-          <div class="ach-spot-amount"><span class="spot-num">$100,000</span></div>
+        <div class="spot-body">
+          <span class="spot-tag"><i class="fa-solid fa-trophy"></i> <span data-i18n="ach.spot.tag">Biggest win yet · 2026</span></span>
+          <div class="spot-amount">$100,000</div>
           <h3 data-i18n="ach.spot.h3">Blueing the Black Sea, Grand Prize Winner</h3>
-          <p data-i18n="ach.spot.p">We went up against brilliant startups from 40 countries, through 3 selection stages, intensive bootcamps and elimination rounds, all the way to a "Shark Tank"-style live pitch finale in Chișinău, Moldova, where BioNova was announced the winner.</p>
-          <div class="ach-spot-stats">
-            <span class="ach-spot-stat"><i class="fa-solid fa-earth-europe"></i> <span data-i18n="ach.spot.s1">40 countries</span></span>
-            <span class="ach-spot-stat"><i class="fa-solid fa-layer-group"></i> <span data-i18n="ach.spot.s2">3 selection stages</span></span>
-            <span class="ach-spot-stat"><i class="fa-solid fa-tower-broadcast"></i> <span data-i18n="ach.spot.s3">Live finale in Chișinău 🇲🇩</span></span>
+          <p data-i18n="ach.spot.p">Up against startups from 40 countries, through 3 selection stages and bootcamps, to a "Shark Tank"-style live finale in Chișinău, Moldova, where BioNova was announced the winner.</p>
+          <div class="spot-backers"><span data-i18n="ach.spot.backed">Backed by</span> <b>World Bank Group</b> <b>UNOPS</b> <b>GEF</b> <b>Civitta</b></div>
+        </div>
+      </article>
+
+      <!-- Tabs: awards / press -->
+      <div class="tabs" data-tabs>
+        <div class="tab-row">
+          <div class="tab-list" role="tablist" aria-label="Recognition">
+            <button class="tab is-active" role="tab" aria-selected="true"  aria-controls="ip-awards" id="t-awards"><i class="fa-solid fa-trophy"></i> <span data-i18n="ach.tab.awards">Awards</span></button>
+            <button class="tab"           role="tab" aria-selected="false" aria-controls="ip-press"  id="t-press" tabindex="-1"><i class="fa-solid fa-newspaper"></i> <span data-i18n="ach.tab.press">Press &amp; blog</span></button>
           </div>
-          <div class="ach-spot-backers">
-            <span class="ach-spot-backed" data-i18n="ach.spot.backed">Backed by</span>
-            <span class="ach-spot-backer">World Bank Group</span>
-            <span class="ach-spot-backer">UNOPS</span>
-            <span class="ach-spot-backer">GEF</span>
-            <span class="ach-spot-backer">Civitta</span>
+          <div class="rail-nav" aria-hidden="false">
+            <button type="button" class="rail-btn" data-rail-prev aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+            <button type="button" class="rail-btn" data-rail-next aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
-        <div class="ach-spot-media">
-          <img src="Images/ECO-WinFlag.jpeg" alt="BioNova announced winner at the Blueing the Black Sea live finale in Chișinău" loading="lazy" onerror="this.closest('.ach-spot-media').classList.add('spot-noimg'); this.remove();"/>
-          <div class="ach-spot-emblem" aria-hidden="true"><i class="fa-solid fa-trophy"></i></div>
+
+        <div class="tab-panel is-active" role="tabpanel" id="ip-awards" aria-labelledby="t-awards">
+          <div class="rail" id="achievementsGrid">
+            <a class="ach-card" href="#" data-img="Images/Greennovation.jpg" data-title="GREENNOVATION Challenge, $25,000" data-text="Winner of the GREENNOVATION Challenge Programme, implemented with the support of UNDP in Georgia and the Embassy of Denmark in Georgia, awarded $25,000 to implement our project in Khobi Municipality.">
+              <div class="ach-media"><img src="Images/Greennovation.jpg" alt="" loading="lazy"/><span class="ach-flag">🇬🇪 2026</span></div>
+              <div class="ach-body"><span class="ach-tag">$25,000 · Win</span><h3>GREENNOVATION Challenge</h3><p>With UNDP Georgia &amp; the Embassy of Denmark, to deploy in Khobi.</p></div>
+            </a>
+            <a class="ach-card" href="#" data-img="Images/YES_BioNova.jpg" data-title="Young Entrepreneur Summit 2026 (YES)" data-text="Global winners out of 100+ startups from 29+ countries.">
+              <div class="ach-media"><img src="Images/YES_BioNova.jpg" alt="" loading="lazy"/><span class="ach-flag">🌍 2026</span></div>
+              <div class="ach-body"><span class="ach-tag">Global win</span><h3>Young Entrepreneur Summit</h3><p>Global winners out of 100+ startups from 29+ countries.</p></div>
+            </a>
+            <a class="ach-card" href="#" data-img="Images/BioNova - Greece4.jpg" data-title="EUROPEN Single Market Expansion Award" data-text="First Georgian startup to win, invited to GEN-E 2025 summit in Greece.">
+              <div class="ach-media"><img src="Images/BioNova - Greece4.jpg" alt="" loading="lazy"/><span class="ach-flag">🇪🇺 2025</span></div>
+              <div class="ach-body"><span class="ach-tag">Global win</span><h3>EUROPEN Single Market Expansion</h3><p>First Georgian startup ever to win, invited to GEN-E 2025 in Greece.</p></div>
+            </a>
+            <a class="ach-card" href="https://www.entrepreneur.com/ka/siakhleebi-da-tendentsiebi/gita-s-sagranto/481009" target="_blank" rel="noopener" data-img="Images/GITA 25K.jpg" data-title="GITA Regional Grant, 25K">
+              <div class="ach-media"><img src="Images/GITA 25K.jpg" alt="" loading="lazy"/><span class="ach-flag">🇬🇪</span></div>
+              <div class="ach-body"><span class="ach-tag">Grant</span><h3>GITA Regional Grant, 25K</h3><p>Non-dilutive funding to scale waste-to-energy.</p></div>
+            </a>
+            <a class="ach-card" href="#" data-img="Images/SBC_BioNova.jpg" data-title="Startupbootcamp Georgia - MVP Program" data-text="Selected among 650+ startups; secured ₾50,000 funding and mentorship to scale our MVP.">
+              <div class="ach-media"><img src="Images/SBC_BioNova.jpg" alt="" loading="lazy"/><span class="ach-flag">🇬🇪</span></div>
+              <div class="ach-body"><span class="ach-tag">Grant · Program</span><h3>Startupbootcamp Georgia</h3><p>Selected among 650+ startups; ₾50,000 to scale our MVP.</p></div>
+            </a>
+            <a class="ach-card" href="https://georgia.socialimpactaward.net/project/bionova/" target="_blank" rel="noopener" data-img="Images/Social Impact 2024.jpg" data-title="Social Impact Award 2024">
+              <div class="ach-media"><img src="Images/Social Impact 2024.jpg" alt="" loading="lazy"/><span class="ach-flag">🇬🇪 2024</span></div>
+              <div class="ach-body"><span class="ach-tag">Win</span><h3>Social Impact Award 2024</h3><p>Recognized for sustainability; invited to the summit in Germany.</p></div>
+            </a>
+            <a class="ach-card" href="#" data-img="Images/Future Agro Challange.jpg" data-title="Future Agro Challenge 2024" data-text="Agropreneurs of the Year, invited to the Agripreneur World Summit in Greece.">
+              <div class="ach-media"><img src="Images/Future Agro Challange.jpg" alt="" loading="lazy"/><span class="ach-flag">🇬🇪 2024</span></div>
+              <div class="ach-body"><span class="ach-tag">Win</span><h3>Future Agro Challenge 2024</h3><p>Agropreneurs of the Year.</p></div>
+            </a>
+            <a class="ach-card" href="https://www.entrepreneur.com/ka/siakhleebi-da-tendentsiebi/cunicorn-tibisi/480650" target="_blank" rel="noopener" data-img="Images/CUnicorn-3.jpg" data-title="CUnicorn Batch 3">
+              <div class="ach-media"><img src="Images/CUnicorn-3.jpg" alt="" loading="lazy"/><span class="ach-flag">🇬🇪</span></div>
+              <div class="ach-body"><span class="ach-tag">Win</span><h3>CUnicorn Batch 3</h3><p>Winner at Caucasus University.</p></div>
+            </a>
+            <a class="ach-card" href="https://www.parp.gov.pl/component/content/article/87661:boot-camp-2-etapu-projektu-wsparcie-rozwoju-administracji-publicznej-i-przedsiebiorczosci-w-gruzji-realizowanego-przez-parp-wspolnie-z-ministerstwem-funduszy-i-polityki-regionalnej" target="_blank" rel="noopener" data-img="Images/Poland.jpg" data-title="Poland AgriTech Acceleration">
+              <div class="ach-media"><img src="Images/Poland.jpg" alt="" loading="lazy"/><span class="ach-flag">🇵🇱</span></div>
+              <div class="ach-body"><span class="ach-tag">Program</span><h3>Poland AgriTech Acceleration</h3><p>Top 3 AgriTech startup from Georgia.</p></div>
+            </a>
+            <a class="ach-card" href="#" data-img="Images/Seed Kaspi 7K.jpg" data-title="SEED Kaspi €7,000" data-text="Funding our first MVP and on-farm pilots with interested farmers and factories.">
+              <div class="ach-media"><img src="Images/Seed Kaspi 7K.jpg" alt="" loading="lazy"/><span class="ach-flag">🇬🇪</span></div>
+              <div class="ach-body"><span class="ach-tag">Grant</span><h3>SEED Kaspi €7,000</h3><p>Funding our first MVP &amp; pilots.</p></div>
+            </a>
+            <a class="ach-card" href="#" data-img="Images/Junior Achievement .jpg" data-title="Junior Achievement Acceleration X" data-text="€2,000 and strong connections with industry leaders.">
+              <div class="ach-media"><img src="Images/Junior Achievement .jpg" alt="" loading="lazy"/><span class="ach-flag">🇬🇪</span></div>
+              <div class="ach-body"><span class="ach-tag">Grant · Program</span><h3>Junior Achievement Acceleration X</h3><p>€2,000 + strong industry connections.</p></div>
+            </a>
+            <a class="ach-card" href="#" data-img="Images/GIST_Image.jpeg" data-title="U.S. GIST Acceleration Program" data-text="Conducted 59+ customer discovery interviews.">
+              <div class="ach-media"><img src="Images/GIST_Image.jpeg" alt="" loading="lazy"/><span class="ach-flag">🇺🇸</span></div>
+              <div class="ach-body"><span class="ach-tag">Program</span><h3>U.S. GIST Acceleration</h3><p>59+ customer discovery interviews.</p></div>
+            </a>
+            <a class="ach-card" href="https://ituseed.com/cohort-2025/" target="_blank" rel="noopener" data-img="Images/ITU_Logo1.png" data-title="ITU SEEDs Portfolio Startup">
+              <div class="ach-media ach-media-logo"><img src="Images/ITU_Logo1.png" alt="" loading="lazy"/><span class="ach-flag">🇹🇷</span></div>
+              <div class="ach-body"><span class="ach-tag">Program</span><h3>ITU SEEDs Portfolio</h3><p>Portfolio startup of Turkey's leading accelerator.</p></div>
+            </a>
+            <a class="ach-card" href="https://www.zerocarbonacademy.com/cleantechawards" target="_blank" rel="noopener" data-img="Images/ZCA_logo.png" data-title="ZCA Cleantech Awards 2025 (UK)">
+              <div class="ach-media ach-media-logo"><img src="Images/ZCA_logo.png" alt="" loading="lazy"/><span class="ach-flag">🇬🇧 2025</span></div>
+              <div class="ach-body"><span class="ach-tag">Nomination</span><h3>ZCA Cleantech Awards (UK)</h3><p>Nominated as Rising Star in cleantech innovation.</p></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="ip-press" aria-labelledby="t-press" hidden>
+          <div class="rail" id="blogGrid">
+            <a class="blog-card" href="https://www.youtube.com/watch?v=2R72a9i5R1I" target="_blank" rel="noopener">
+              <div class="blog-thumb"><img src="Images/BioNova_EU_VID.png" alt="" loading="lazy"><span class="blog-play"><i class="fa-solid fa-play"></i></span></div>
+              <div class="blog-body"><span class="blog-meta">April 2026 · Video</span><h3>BioNova Featured by EU: Turning Waste into Energy</h3><p>An official EU video on our mission to turn livestock waste into energy and revenue.</p></div>
+            </a>
+            <a class="blog-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7447593658373292032" target="_blank" rel="noopener">
+              <div class="blog-thumb"><img src="Images/dena_Blog.jpg" alt="" loading="lazy"></div>
+              <div class="blog-body"><span class="blog-meta">March 2026 · Events</span><h3>BioNova at SET Tech Festival Berlin</h3><p>Invited by dena (German Energy Agency) to showcase our solution and explore EU expansion.</p></div>
+            </a>
+            <a class="blog-card" href="https://euneighbourseast.eu/news/stories/bionova-turning-waste-into-clean-energy-in-georgia/" target="_blank" rel="noopener">
+              <div class="blog-thumb"><img src="Images/Slush_Blog.png" alt="" loading="lazy"></div>
+              <div class="blog-body"><span class="blog-meta">November 2025 · Press</span><h3>From Idea to Impact: Featured by EU Neighbours East</h3><p>How farmer interviews and early prototypes became a scalable waste-to-energy solution.</p></div>
+            </a>
+            <a class="blog-card" href="https://www.europen-packaging.eu/video/meet-the-winner-of-the-europen-single-market-start-up-award/" target="_blank" rel="noopener">
+              <div class="blog-thumb"><img src="Images/Europen_Logo_Blog.png" alt="" loading="lazy"></div>
+              <div class="blog-body"><span class="blog-meta">June 2025 · Award</span><h3>First Georgian Startup to Win the EUROPEN Award</h3><p>European recognition for our circular waste-to-energy innovation.</p></div>
+            </a>
+            <a class="blog-card" href="https://cbw.ge/startup/winners-of-the-2024-social-impact-award-announced" target="_blank" rel="noopener">
+              <div class="blog-thumb"><img src="Images/Social_impact_BLOG.png" alt="" loading="lazy"></div>
+              <div class="blog-body"><span class="blog-meta">October 2024 · Award</span><h3>BioNova Wins the 2024 Social Impact Award</h3><p>Recognized for turning organic waste into clean energy and bio-fertilizer.</p></div>
+            </a>
+          </div>
         </div>
       </div>
 
-      <!-- Impact stat bar (numbers count up on scroll) -->
-      <div class="ach-stats" id="achStats">
-        <div class="ach-stat"><span class="ach-stat-num" data-count="15">0</span><span class="ach-stat-lbl" data-i18n="ach.stat.awards">Awards &amp; recognitions</span></div>
-        <div class="ach-stat"><span class="ach-stat-num" data-count="8">0</span><span class="ach-stat-lbl" data-i18n="ach.stat.countries">Countries</span></div>
-        <div class="ach-stat"><span class="ach-stat-num" data-prefix="$" data-count="180" data-suffix="K+">0</span><span class="ach-stat-lbl" data-i18n="ach.stat.secured">Secured in grants</span></div>
-      </div>
+      <!-- Carbon credits teaser (future plan) -->
+      <aside class="carbon-strip">
+        <div class="carbon-icon"><i class="fa-solid fa-earth-europe"></i></div>
+        <div class="carbon-txt">
+          <span class="pill pill-soon" data-i18n="carbon.badge">Future plan</span>
+          <h3 data-i18n="carbon.h2">Carbon offset certificates</h3>
+          <p data-i18n="carbon.sub">Offset your car rides, flights or electricity with Gold Standard verified credits from our biogas projects. 1 tonne CO₂ = $30.</p>
+        </div>
+        <div class="carbon-imgs" aria-hidden="true">
+          <img src="Images/OffsetYourCarRides.png" alt="" loading="lazy"/>
+          <img src="Images/OffsetYourFlights.png" alt="" loading="lazy"/>
+          <img src="Images/OffsetYourElectricity.png" alt="" loading="lazy"/>
+        </div>
+        <a href="#contact" class="btn btn-outline btn-sm" data-i18n="carbon.cta">Join the waitlist</a>
+      </aside>
+    </div>
 
-      <!-- Filter chips -->
-      <div class="ach-filters" role="tablist" aria-label="Filter awards">
-        <button type="button" class="ach-chip is-active" data-cat="all"><span data-i18n="ach.chip.all">All</span><span class="ach-chip-n" aria-hidden="true"></span></button>
-        <button type="button" class="ach-chip" data-cat="win"><span data-i18n="ach.chip.win">Wins</span><span class="ach-chip-n" aria-hidden="true"></span></button>
-        <button type="button" class="ach-chip" data-cat="grant"><span data-i18n="ach.chip.grant">Grants</span><span class="ach-chip-n" aria-hidden="true"></span></button>
-        <button type="button" class="ach-chip" data-cat="accel"><span data-i18n="ach.chip.accel">Programs</span><span class="ach-chip-n" aria-hidden="true"></span></button>
-        <button type="button" class="ach-chip" data-cat="global"><span data-i18n="ach.chip.global">Global</span><span class="ach-chip-n" aria-hidden="true"></span></button>
-      </div>
-
-      <div class="achievement-grid" id="achievementsGrid" aria-label="Awards and achievements">
-        <a class="ach-card ach-feat" data-cat="win grant" data-flag="🇬🇪" data-year="2026" target="_blank" data-img="Images/Greennovation.jpg" data-title="GREENNOVATION Challenge, $25,000" data-text="Winner of the GREENNOVATION Challenge Programme, implemented with the support of UNDP in Georgia and the Embassy of Denmark in Georgia, awarded $25,000 to implement our project in Khobi Municipality.">
-          <div class="ach-media"><img src="Images/Greennovation.jpg" alt="BioNova wins the GREENNOVATION Challenge" loading="lazy" onerror="this.closest('.ach-media').classList.add('ach-media-noimg'); this.remove();"/></div>
-          <div class="ach-body"><span class="ach-top-tag">🏆 $25,000 Win</span><h3>GREENNOVATION Challenge</h3><p>Won $25,000 with UNDP Georgia &amp; the Embassy of Denmark to deploy in Khobi Municipality.</p></div>
-        </a>
-        <a class="ach-card ach-feat" data-cat="global" data-flag="🌍" data-year="2026" target="_blank" data-img="Images/YES_BioNova.jpg" data-title="Young Entrepreneur Summit 2026 (YES)" data-text="Global winners out of 100+ startups from 29+ countries.">
-          <div class="ach-media"><img src="Images/YES_BioNova.jpg" alt="Young Entrepreneur Summit 2026"/></div>
-          <div class="ach-body"><span class="ach-top-tag">🏆 Top Win</span><h3>Young Entrepreneur Summit (YES)</h3><p>Crowned global winners out of 100+ startups from 29+ countries.</p></div>
-        </a>
-        <a class="ach-card ach-feat" data-cat="global" data-flag="🇬🇪" data-year="2025" target="_blank" data-img="Images/BioNova - Greece4.jpg" data-title="EUROPEN Single Market Expansion Award" data-text="First Georgian startup to win, invited to GEN-E 2025 summit in Greece.">
-          <div class="ach-media"><img src="Images/BioNova - Greece4.jpg" alt="EUROPEN Single Market Expansion Award"/></div>
-          <div class="ach-body"><span class="ach-top-tag">🏆 Top Win</span><h3>EUROPEN Single Market Expansion</h3><p>First Georgian startup ever to win, invited to GEN-E 2025 in Greece.</p></div>
-        </a>
-        <a class="ach-card" data-cat="win" data-flag="🇬🇪" href="https://www.entrepreneur.com/ka/siakhleebi-da-tendentsiebi/cunicorn-tibisi/480650" data-img="Images/CUnicorn-3.jpg" target="_blank" data-title="CUnicorn Batch 3" data-text="BioNova emerged as the winner of CUnicorn Batch 3 at Caucasus University, fueling our drive to expand sustainable AgTech.">
-          <div class="ach-media"><img src="Images/CUnicorn-3.jpg" alt="CUnicorn Batch 3 award"/></div>
-          <div class="ach-body"><h3>CUnicorn Batch 3</h3><p>Winner at Caucasus University.</p></div>
-        </a>
-        <a class="ach-card" data-cat="win" data-flag="🇬🇪" data-year="2024" href="https://georgia.socialimpactaward.net/project/bionova/" data-img="Images/Social Impact 2024.jpg" target="_blank" data-title="Social Impact Award 2024" data-text="Recognized for sustainability and social innovation. Invitation to the Social Entrepreneurship Summit in Germany.">
-          <div class="ach-media"><img src="Images/Social Impact 2024.jpg" alt="Social Impact Award 2024"/></div>
-          <div class="ach-body"><h3>Social Impact Award 2024</h3><p>Recognized for sustainability.</p></div>
-        </a>
-        <a class="ach-card" data-cat="grant" data-flag="🇬🇪" href="https://www.entrepreneur.com/ka/siakhleebi-da-tendentsiebi/gita-s-sagranto/481009" target="_blank" data-img="Images/GITA 25K.jpg" data-title="GITA Regional Grant, 25K" data-text="Key non-dilutive funding helping us scale waste-to-energy technology.">
-          <div class="ach-media"><img src="Images/GITA 25K.jpg" alt="GITA 25K grant"/></div>
-          <div class="ach-body"><h3>GITA Regional Grant, 25K</h3><p>Non-dilutive funding to scale.</p></div>
-        </a>
-        <a class="ach-card" data-cat="accel global" data-flag="🇵🇱" href="https://www.parp.gov.pl/component/content/article/87661:boot-camp-2-etapu-projektu-wsparcie-rozwoju-administracji-publicznej-i-przedsiebiorczosci-w-gruzji-realizowanego-przez-parp-wspolnie-z-ministerstwem-funduszy-i-polityki-regionalnej" data-img="Images/Poland.jpg" target="_blank" data-title="Poland AgriTech Acceleration" data-text="Top 3 AgriTech startup from Georgia, taking BioNova to an international stage.">
-          <div class="ach-media"><img src="Images/Poland.jpg" alt="Poland AgriTech Program"/></div>
-          <div class="ach-body"><h3>Poland AgriTech Acceleration</h3><p>Top 3 AgriTech startup.</p></div>
-        </a>
-        <a class="ach-card" data-cat="win" data-flag="🇬🇪" data-year="2024" target="_blank" data-img="Images/Future Agro Challange.jpg" data-title="Future Agro Challenge 2024" data-text="Agropreneurs of the Year, invited to the Agripreneur World Summit in Greece.">
-          <div class="ach-media"><img src="Images/Future Agro Challange.jpg" alt="Future Agro Challenge 2024"/></div>
-          <div class="ach-body"><h3>Future Agro Challenge 2024</h3><p>Agropreneurs of the Year.</p></div>
-        </a>
-        <a class="ach-card" data-cat="grant accel" data-flag="🇬🇪" target="_blank" data-img="Images/Seed Kaspi 7K.jpg" data-title="SEED Kaspi €7,000" data-text="Funding our first MVP and on-farm pilots with interested farmers and factories.">
-          <div class="ach-media"><img src="Images/Seed Kaspi 7K.jpg" alt="SEED Kaspi grant"/></div>
-          <div class="ach-body"><h3>SEED Kaspi €7,000</h3><p>Funding our first MVP &amp; pilots.</p></div>
-        </a>
-        <a class="ach-card" data-cat="accel grant" data-flag="🇬🇪" target="_blank" data-img="Images/Junior Achievement .jpg" data-title="Junior Achievement Acceleration X" data-text="€2,000 and strong connections with industry leaders.">
-          <div class="ach-media"><img src="Images/Junior Achievement .jpg" alt="Junior Achievement Acceleration X"/></div>
-          <div class="ach-body"><h3>Junior Achievement Acceleration X</h3><p>€2,000 + strong connections.</p></div>
-        </a>
-        <a class="ach-card" data-cat="accel" data-flag="🇺🇸" target="_blank" data-img="Images/GIST_Image.jpeg" data-title="U.S. GIST Acceleration Program" data-text="Conducted 59+ customer discovery interviews">
-          <div class="ach-media"><img src="Images/GIST_Image.jpeg" alt="U.S. GIST Program"/></div>
-          <div class="ach-body"><h3>U.S. GIST Acceleration Program</h3><p>Conducted 59+ customer discovery interviews</p></div>
-        </a>
-        <a class="ach-card" data-cat="accel global" data-flag="🇹🇷" href="https://ituseed.com/cohort-2025/" target="_blank" data-img="Images/ITU_Logo1.png" data-title="ITU SEEDs Portfolio Startup" data-text="Selected as a portfolio startup of ITU SEEDs | Turkey's leading accelerator">
-          <div class="ach-media"><img src="Images/ITU_Logo1.png" alt="ITU SEEDs"/></div>
-          <div class="ach-body"><h3>ITU SEEDs Portfolio Startup</h3><p>Selected as a portfolio startup of ITU SEEDs | Turkey's leading accelerator</p></div>
-        </a>
-        <a class="ach-card" data-cat="global" data-flag="🇬🇧" data-year="2025" href="https://www.zerocarbonacademy.com/cleantechawards" target="_blank" data-img="Images/ZCA_logo.png" data-title="ZCA Cleantech Awards 2025 (UK)" data-text="Nominated as Rising Star in cleantech innovation">
-          <div class="ach-media"><img src="Images/ZCA_logo.png" alt="ZCA Cleantech Awards"/></div>
-          <div class="ach-body"><h3>ZCA Cleantech Awards 2025 (UK)</h3><p>Nominated as Rising Star in cleantech innovation</p></div>
-        </a>
-        <a class="ach-card" data-cat="accel grant" data-flag="🇬🇪" target="_blank" data-img="Images/SBC_BioNova.jpg" data-title="Startubootcamp Georgia - MVP Program" data-text="Selected among 650+ startups; secured ₾50,000 funding and mentorship to scale our MVP.">
-          <div class="ach-media"><img src="Images/SBC_BioNova.jpg" alt="Startubootcamp Georgia"/></div>
-          <div class="ach-body"><h3>Startubootcamp Georgia - MVP Program</h3><p>Selected among 650+ startups; ₾50,000 funding to scale.</p></div>
-        </a>
-      </div>
-      <div class="see-more-wrap">
-        <button type="button" class="btn see-more-btn" id="achSeeMore" aria-expanded="false" aria-controls="achievementsGrid" data-i18n="ach.seemore">See more awards</button>
+    <!-- Partners marquee -->
+    <div class="partners" aria-label="Partners">
+      <p class="partners-lbl" data-i18n="partners.lbl">Supported by 14 partner organizations</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="Images/Cu-Logo-Color.png" alt="Caucasus University"/>
+          <img src="Images/JA-Europe.png" alt="JA Europe"/>
+          <img src="Images/Social Impact - Logo-picaai.png" alt="Social Impact Award"/>
+          <img src="Images/JA - Logo (2).png" alt="Junior Achievement"/>
+          <img src="Images/Danish - Logo (2).png" alt="Danish Refugee Council"/>
+          <img src="Images/GITA - Logo.png" alt="GITA"/>
+          <img src="Images/Rethink - Logo.png" alt="Rethink"/>
+          <img src="Images/Future Agro - Logo.png" alt="Future Agro Challenge"/>
+          <img src="Images/Seed Kaspi - Logo.png" alt="SEED Kaspi"/>
+          <img src="Images/SA - Logo.png" alt="Social Entrepreneurship Summit"/>
+          <img src="Images/Parp - Logo.png" alt="PARP"/>
+          <img src="Images/ITU_Logo1.png" alt="ITU SEEDs"/>
+          <img src="Images/denaNewLogo.png" alt="dena"/>
+          <img src="Images/GFA_logo.png" alt="Georgian Farmers' Association"/>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Achievements modal -->
-  <dialog class="ach-dialog" id="achDialog" aria-label="Achievement details">
-    <button class="ach-close" type="button" aria-label="Close dialog">
-      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-    </button>
+  <!-- Award details dialog -->
+  <dialog class="ach-dialog" id="achDialog" aria-label="Award details">
+    <button class="ach-close" type="button" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <img id="achDialogImg" src="" alt="" />
     <div class="ach-dialog-body">
-      <img id="achDialogImg" src="" alt="" />
       <h3 id="achDialogTitle"></h3>
       <p id="achDialogText"></p>
-      <a id="achDialogOpen" class="btn ach-open" href="" target="_blank" rel="noopener">Open image</a>
     </div>
   </dialog>
 
-  <!-- BLOG -->
-  <section id="blog" aria-label="BioNova blog and articles">
-    <div class="container">
-      <span class="eyebrow"><i class="fa-solid fa-newspaper"></i><span data-i18n="blog.eyebrow">Insights</span></span>
-        <h2 data-i18n="blog.h2">Blog</h2>
-      <p class="blog-sub" data-i18n="blog.sub">Articles, updates, pilots, and behind-the-scenes engineering.</p>
-      <div class="blog-grid" id="blogGrid">
-        <article class="blog-card">
-          <a class="blog-link" href="https://www.youtube.com/watch?v=2R72a9i5R1I" target="_blank">
-            <div class="blog-thumb"><img src="Images/BioNova_EU_VID.png" alt=""></div>
-            <div class="blog-body">
-               <div class="blog-meta">April 2026 • Video</div>
-              <h3 class="blog-title">BioNova Featured by EU: Turning Waste into Energy</h3>
-              <p class="blog-excerpt">BioNova was featured in an official EU video, highlighting our mission to turn livestock waste into energy and revenue, with support from the EU and its partner programs.</p>
-              <span class="blog-cta">Watch video →</span>
-            </div>
-          </a>
-        </article>
-        <article class="blog-card">
-          <a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7447593658373292032" target="_blank">
-            <div class="blog-thumb"><img src="Images/dena_Blog.jpg" alt=""></div>
-            <div class="blog-body">
-               <div class="blog-meta">March 2026 • Events</div>
-              <h3 class="blog-title">BioNova at SET Tech Festival Berlin: From Local Farms to Global Stage</h3>
-              <p class="blog-excerpt">Invited by our partner dena(German Energy Agency), BioNova showcased its waste-to-energy solution at SET Tech Festival, engaging with leading institutions and exploring expansion opportunities across the EU energy market.</p>
-              <span class="blog-cta">Read article →</span>
-            </div>
-          </a>
-        </article>
-        <article class="blog-card">
-          <a class="blog-link" href="https://euneighbourseast.eu/news/stories/bionova-turning-waste-into-clean-energy-in-georgia/" target="_blank">
-            <div class="blog-thumb"><img src="Images/Slush_Blog.png" alt="BioNova featured by EU Neighbours East"></div>
-            <div class="blog-body">
-              <div class="blog-meta">November 2025 • Press</div>
-              <h3 class="blog-title">From Idea to Impact: BioNova Featured by EU Neighbours East</h3>
-              <p class="blog-excerpt">BioNova was featured by EU Neighbours East, highlighting how farmer interviews and early prototypes evolved into a scalable waste-to-energy solution supported by EU4Youth and international partners.</p>
-              <span class="blog-cta">Read article →</span>
-            </div>
-          </a>
-        </article>
-        <article class="blog-card">
-          <a class="blog-link" href="https://www.europen-packaging.eu/video/meet-the-winner-of-the-europen-single-market-start-up-award/" target="_blank">
-            <div class="blog-thumb"><img src="Images/Europen_Logo_Blog.png" alt="EUROPEN Award Winner"></div>
-            <div class="blog-body">
-              <div class="blog-meta">June 2025</div>
-              <h3 class="blog-title">First Georgian Startup to Win the EUROPEN Single Market Start-up Award</h3>
-              <p class="blog-excerpt">BioNova became the first startup from Georgia to win the EUROPEN Single Market Start-up Award, gaining European recognition for our circular waste-to-energy innovation.</p>
-              <span class="blog-cta">Read article →</span>
-            </div>
-          </a>
-        </article>
-        <article class="blog-card">
-          <a class="blog-link" href="https://cbw.ge/startup/winners-of-the-2024-social-impact-award-announced" target="_blank">
-            <div class="blog-thumb"><img src="Images/Social_impact_BLOG.png" alt="BioNova wins the 2024 Social Impact Award"></div>
-            <div class="blog-body">
-              <div class="blog-meta">October 2024</div>
-              <h3 class="blog-title">BioNova Wins the 2024 Social Impact Award</h3>
-              <p class="blog-excerpt">BioNova was named a winner of the 2024 Social Impact Award, recognizing our solution for turning organic waste into clean energy and biofertilizer while supporting sustainable agriculture.</p>
-              <span class="blog-cta">Read article →</span>
-            </div>
-          </a>
-        </article>
-      </div>
-      <div class="see-more-wrap">
-        <button type="button" class="btn see-more-btn" id="blogSeeMore" aria-expanded="false" aria-controls="blogGrid" data-i18n="blog.seemore">See more articles</button>
-      </div>
-    </div>
-  </section>
-
   <!-- ═══ TEAM ═══ -->
-  <section id="founders">
+  <section id="team" class="section">
     <div class="container">
-      <span class="eyebrow"><i class="fa-solid fa-users"></i><span data-i18n="team.eyebrow">The People</span></span>
-        <h2><span id="teamTitle">Founders</span></h2>
+      <span class="eyebrow" data-i18n="team.eyebrow">The people</span>
+      <h2><span id="teamTitle">Founders</span></h2>
       <div class="team-toggle" role="tablist" aria-label="People tabs">
         <button class="toggle-btn is-active" id="tab-founders"  role="tab" aria-selected="true"  aria-controls="panel-founders" data-i18n="team.founders">Founders</button>
-        <button class="toggle-btn"           id="tab-team"      role="tab" aria-selected="false" aria-controls="panel-team"      data-i18n="team.core">Core Team</button>
-        <button class="toggle-btn"           id="tab-advisors"  role="tab" aria-selected="false" aria-controls="panel-advisors"  data-i18n="team.advisors">Advisors</button>
+        <button class="toggle-btn"           id="tab-team"      role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-team"      data-i18n="team.core">Core Team</button>
+        <button class="toggle-btn"           id="tab-advisors"  role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-advisors"  data-i18n="team.advisors">Advisors</button>
       </div>
       <div class="people-panels">
-        <div class="panel show" id="panel-founders" role="tabpanel" aria-labelledby="tab-founders">
+        <div class="panel is-active" id="panel-founders" role="tabpanel" aria-labelledby="tab-founders">
           <div class="founders-container">
-            <div class="founder"><img src="Images/CEO-Image2.jpeg" alt="Nikoloz Gongliashvili"/><h3 data-i18n="team.p1.name">Nikoloz Gongliashvili</h3><p data-i18n="team.p1.role">CEO</p><div class="founder-social"><a href="https://www.linkedin.com/in/nikoloz-gongliashvili/" class="linkedin-btn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
-            <div class="founder"><img src="Images/ECO-CTO.jpg" alt="Nikoloz Chikhladze"/><h3 data-i18n="team.p2.name">Nikoloz Chikhladze</h3><p data-i18n="team.p2.role">CTO</p><div class="founder-social"><a href="https://www.linkedin.com/in/nikoloz-chikhladze-901181271/" class="linkedin-btn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+            <div class="founder"><img src="Images/CEO-Image2.jpeg" alt="Nikoloz Gongliashvili"/><h3 data-i18n="team.p1.name">Nikoloz Gongliashvili</h3><p data-i18n="team.p1.role">CEO</p><div class="founder-social"><a href="https://www.linkedin.com/in/nikoloz-gongliashvili/" class="linkedin-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+            <div class="founder"><img src="Images/ECO-CTO.jpg" alt="Nikoloz Chikhladze"/><h3 data-i18n="team.p2.name">Nikoloz Chikhladze</h3><p data-i18n="team.p2.role">CTO</p><div class="founder-social"><a href="https://www.linkedin.com/in/nikoloz-chikhladze-901181271/" class="linkedin-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
           </div>
         </div>
         <div class="panel" id="panel-team" role="tabpanel" aria-labelledby="tab-team" hidden>
           <div class="founders-container">
-            <div class="founder"><img src="Images/CFO - Image.jpg" alt="Mariam Beltadze"/><h3 data-i18n="team.p3.name">Mariam Beltadze</h3><p data-i18n="team.p3.role">CFO</p><div class="founder-social"><a href="https://www.linkedin.com/in/mariam-beltadze-538455353/" class="linkedin-btn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
-            <div class="founder"><img src="Images/CPO - Image-pica.png" alt="Abdul Rehman"/><h3 data-i18n="team.p4.name">Abdul Rehman</h3><p data-i18n="team.p4.role">CPO</p><div class="founder-social"><a href="https://www.linkedin.com/in/engr-abdul-rehman-425235242/" class="linkedin-btn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
-            <div class="founder"><img src="Images/Nikoladze.jpg" alt="Nino Nikoladze"/><h3 data-i18n="team.p5.name">Nino Nikoladze</h3><p data-i18n="team.p5.role">COO</p><div class="founder-social"><a href="https://www.linkedin.com/in/nino-nikoladze-63b796293/" class="linkedin-btn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+            <div class="founder"><img src="Images/CFO - Image.jpg" alt="Mariam Beltadze"/><h3 data-i18n="team.p3.name">Mariam Beltadze</h3><p data-i18n="team.p3.role">CFO</p><div class="founder-social"><a href="https://www.linkedin.com/in/mariam-beltadze-538455353/" class="linkedin-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+            <div class="founder"><img src="Images/CPO - Image-pica.png" alt="Abdul Rehman"/><h3 data-i18n="team.p4.name">Abdul Rehman</h3><p data-i18n="team.p4.role">CPO</p><div class="founder-social"><a href="https://www.linkedin.com/in/engr-abdul-rehman-425235242/" class="linkedin-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+            <div class="founder"><img src="Images/Nikoladze.jpg" alt="Nino Nikoladze"/><h3 data-i18n="team.p5.name">Nino Nikoladze</h3><p data-i18n="team.p5.role">COO</p><div class="founder-social"><a href="https://www.linkedin.com/in/nino-nikoladze-63b796293/" class="linkedin-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
           </div>
         </div>
         <div class="panel" id="panel-advisors" role="tabpanel" aria-labelledby="tab-advisors" hidden>
           <div class="founders-container">
-            <div class="founder"><img src="Images/Advisor - Image.png" alt="Irakli Svanidze"/><h3 data-i18n="team.p6.name">Irakli Svanidze</h3><p data-i18n="team.p6.role">Startup Mentor | Head of Innovation</p><div class="founder-social"><a href="https://www.linkedin.com/in/irakli-svanidze-b3a34914a/" class="linkedin-btn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div></div>   
-            <div class="founder"><img src="Images/Mentor_Cecily Kovatch.jpg" alt="Cecily Kovatch"/><h3 data-i18n="team.p7.name">Cecily Kovatch</h3><p data-i18n="team.p7.role">NJEDA Managing Director | Harvard Business School MBA</p><div class="founder-social"><a href="https://www.linkedin.com/in/cecilykovatch/" class="linkedin-btn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
-            <div class="founder"><img src="Images/Thomas-Mentor.jpg" alt="Thomas Wittig"/><h3 data-i18n="team.p8.name">Thomas Wittig</h3><p data-i18n="team.p8.role">CEO @ WITTIGONIA | Digital Growth, Data Insights, Strategy & Optimization</p><div class="founder-social"><a href="https://www.linkedin.com/in/thomaswittig/" class="linkedin-btn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
-            <div class="founder"><img src="Images/Tamta - GFA.jpeg" alt="Tamta Mamulaidze" class="img-top"/><h3 data-i18n="team.p9.name">Tamta Mamulaidze</h3><p data-i18n="team.p9.role">Head of Innovation &amp; AgriTech | Georgian Farmers' Association (GFA)</p><div class="founder-social"><a href="https://www.linkedin.com/in/thomaswittig/" class="linkedin-btn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+            <div class="founder"><img src="Images/Advisor - Image.png" alt="Irakli Svanidze"/><h3 data-i18n="team.p6.name">Irakli Svanidze</h3><p data-i18n="team.p6.role">Startup Mentor | Head of Innovation</p><div class="founder-social"><a href="https://www.linkedin.com/in/irakli-svanidze-b3a34914a/" class="linkedin-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+            <div class="founder"><img src="Images/Mentor_Cecily Kovatch.jpg" alt="Cecily Kovatch"/><h3 data-i18n="team.p7.name">Cecily Kovatch</h3><p data-i18n="team.p7.role">NJEDA Managing Director | Harvard Business School MBA</p><div class="founder-social"><a href="https://www.linkedin.com/in/cecilykovatch/" class="linkedin-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+            <div class="founder"><img src="Images/Thomas-Mentor.jpg" alt="Thomas Wittig"/><h3 data-i18n="team.p8.name">Thomas Wittig</h3><p data-i18n="team.p8.role">CEO @ WITTIGONIA | Digital Growth, Data Insights, Strategy & Optimization</p><div class="founder-social"><a href="https://www.linkedin.com/in/thomaswittig/" class="linkedin-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+            <div class="founder"><img src="Images/Tamta - GFA.jpeg" alt="Tamta Mamulaidze" class="img-top"/><h3 data-i18n="team.p9.name">Tamta Mamulaidze</h3><p data-i18n="team.p9.role">Head of Innovation &amp; AgriTech | Georgian Farmers' Association (GFA)</p><div class="founder-social"><a href="https://www.linkedin.com/in/thomaswittig/" class="linkedin-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══ PARTNERS ═══ -->
-  <section id="partners">
-    <div class="container partners-header">
-      <div class="partners-badge">
-        <span class="partners-badge-dot"></span>
-        <span data-i18n="partners.badge">Trusted by leaders</span>
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact" class="section section-dark contact">
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow eyebrow-light" data-i18n="contact.eyebrow">Get in touch</span>
+        <h2 data-i18n="contact.h2">Get more out of your manure</h2>
+        <p data-i18n="contact.p">We'll help you turn organic waste into energy and new revenue. Tell us about your farm and we'll size the right digester.</p>
       </div>
-      <span class="eyebrow"><i class="fa-solid fa-handshake"></i><span data-i18n="partners.eyebrow">Ecosystem</span></span>
-        <h2 data-i18n-html="partners.h2">Our <span class="partners-title-accent">Partners</span></h2>
-      <p class="partner-sub" data-i18n="partners.sub">Organizations supporting BioNova's mission.</p>
-      <div class="partners-stats">
-        <div class="partners-stat">
-          <span class="partners-stat-num">14</span>
-          <span class="partners-stat-label" data-i18n="partners.orgs">partner orgs</span>
-        </div>
-        <div class="partners-stat-divider"></div>
-        <div class="partners-stat">
-          <span class="partners-stat-num">4+</span>
-          <span class="partners-stat-label" data-i18n="partners.countries">countries</span>
-        </div>
-        <div class="partners-stat-divider"></div>
-        <div class="partners-stat">
-          <span class="partners-stat-num">$180K+</span>
-          <span class="partners-stat-label" data-i18n="partners.grants">in grants secured</span>
+      <div class="contact-cards">
+        <a class="contact-card" href="tel:+995599218829"><i class="fa-solid fa-phone"></i><span><small data-i18n="contact.call">Call us</small><b>+995 599 21 88 29</b></span></a>
+        <a class="contact-card" href="mailto:info@bionovadigesters.com"><i class="fa-solid fa-envelope"></i><span><small data-i18n="contact.mail">Email us</small><b>info@bionovadigesters.com</b></span></a>
+        <div class="contact-social">
+          <a href="https://www.linkedin.com/company/bionovatech/" target="_blank" rel="noopener" aria-label="BioNova on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.youtube.com/@BioNovaLLC" target="_blank" rel="noopener" aria-label="BioNova on YouTube"><i class="fa-brands fa-youtube"></i></a>
         </div>
       </div>
     </div>
-    <div class="partner-track-wrap">
-      <div class="partner-track" id="partnerRow1" aria-label="Partners logos row 1">
-        <div class="partner-item"><img src="Images/Cu-Logo-Color.png" alt="Caucasus University"/></div>
-        <div class="partner-item"><img src="Images/JA-Europe.png" alt="JA Europe"/></div>
-        <div class="partner-item"><img src="Images/Social Impact - Logo-picaai.png" alt="Social Impact Award"/></div>
-        <div class="partner-item"><img src="Images/JA - Logo (2).png" alt="Junior Achievement"/></div>
-        <div class="partner-item"><img src="Images/Danish - Logo (2).png" alt="Danish Refugee Council"/></div>
-        <div class="partner-item"><img src="Images/GITA - Logo.png" alt="GITA"/></div>
-        <div class="partner-item"><img src="Images/Rethink - Logo.png" alt="Rethink"/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/Cu-Logo-Color.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/JA-Europe.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/Social Impact - Logo-picaai.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/JA - Logo (2).png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/Danish - Logo (2).png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/GITA - Logo.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/Rethink - Logo.png" alt=""/></div>
-      </div>
-    </div>
-    <div class="partner-track-wrap">
-      <div class="partner-track partner-track-reverse" id="partnerRow2" aria-label="Partners logos row 2">
-        <div class="partner-item"><img src="Images/Future Agro - Logo.png" alt="Future Agro Challenge"/></div>
-        <div class="partner-item"><img src="Images/Seed Kaspi - Logo.png" alt="SEED Kaspi"/></div>
-        <div class="partner-item"><img src="Images/SA - Logo.png" alt="Social Entrepreneurship Summit"/></div>
-        <div class="partner-item"><img src="Images/Parp - Logo.png" alt="PARP"/></div>
-        <div class="partner-item"><img src="Images/ITU_Logo1.png" alt="ITU SEEDs"/></div>
-        <div class="partner-item"><img src="Images/denaNewLogo.png" alt="Dena"/></div>
-        <div class="partner-item"><img src="Images/GFA_logo.png" alt="GFA"/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/Future Agro - Logo.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/Seed Kaspi - Logo.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/SA - Logo.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/Parp - Logo.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/ITU_Logo1.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/denaNewLogo.png" alt=""/></div>
-        <div class="partner-item" aria-hidden="true"><img src="Images/GFA_logo.png" alt=""/></div>
-      </div>
-    </div>
+    <footer class="container site-footer">
+      <a href="#hero" class="brand brand-sm"><img src="Images/bionova-logo.png" alt="" width="45" height="24"/><span>BioNova</span></a>
+      <p data-i18n="footer">© 2026 BioNova. All Rights Reserved.</p>
+    </footer>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="contact-wave" aria-hidden="true">
-      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
-        <path d="M0,44 C240,88 480,4 720,30 C960,56 1200,10 1440,48 L1440,0 L0,0 Z" fill="#e8f5e9"/>
-      </svg>
-    </div>
-    <div class="container">
-      <span class="eyebrow"><i class="fa-solid fa-envelope"></i><span data-i18n="contact.eyebrow">Get In Touch</span></span>
-        <h2 data-i18n="contact.h2">Get More Out of Your Manure</h2>
-      <p data-i18n="contact.p">We'll help you turn organic waste into energy and new revenue.</p>
-      <div class="contact-details">
-        <div class="contact-item"><i class="fas fa-phone-alt" aria-hidden="true"></i><div><p>+995 599 21 88 29</p></div></div>
-        <div class="contact-item"><i class="fas fa-envelope" aria-hidden="true"></i><div><p>info@bionovadigesters.com</p></div></div>
+  </main>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- ═══ DIGESTER 3D VIEWER MODAL (hidden feature, button disabled for now) ═══ -->
+  <div class="dm-overlay" id="dmOverlay">
+    <div class="dm-modal" role="dialog" aria-modal="true" aria-label="BioNova Digester 3D Viewer">
+      <button class="dm-close" id="dmClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="dm-viewer-wrap">
+        <canvas id="dmCanvas" class="dm-canvas"></canvas>
+        <div id="dmSpinner" class="dm-spinner">Loading…</div>
+        <div class="dm-part-label" id="dmPartLabel"></div>
       </div>
-      <div class="contact-social">
-        <a href="https://www.youtube.com/@BioNovaLLC" target="_blank" aria-label="BioNova on Youtube"><img src="Images/YT_Logo.png" alt="Youtube icon"/></a>
-        <a href="https://www.linkedin.com/company/bionovatech/" target="_blank" aria-label="BioNova on LinkedIn"><img src="Images/Linkedin.png" alt="LinkedIn icon"/></a>
+      <div class="dm-controls">
+        <button class="dm-wire-btn" id="dmWireframe"><i class="fa-solid fa-border-none"></i> Wireframe</button>
+        <div class="dm-swatches">
+          <button class="dm-swatch dm-swatch-active" data-color="original" title="Reset"></button>
+          <button class="dm-swatch" data-color="#3b82f6" style="background:#3b82f6" title="Blue"></button>
+          <button class="dm-swatch" data-color="#ef4444" style="background:#ef4444" title="Red"></button>
+          <button class="dm-swatch" data-color="#f97316" style="background:#f97316" title="Orange"></button>
+          <button class="dm-swatch" data-color="#facc15" style="background:#facc15" title="Gold"></button>
+          <button class="dm-swatch" data-color="#ffffff" style="background:#e5e5e5" title="White"></button>
+        </div>
       </div>
     </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
-      <p data-i18n="footer">&copy; 2026 BioNova. All Rights Reserved.</p>
-    </div>
-  </footer>
-
-  <button id="backToTop" class="back-to-top" aria-label="Back to top">
-    <i class="fas fa-chevron-up" aria-hidden="true"></i>
-  </button>
-
-  <!-- Language switcher — fixed floating buttons -->
-  <div class="lang-switcher" role="group" aria-label="Language selector">
-    <button class="lang-btn" data-lang="ka" aria-label="Georgian-ზე გადართვა">
-      <img src="Images/GEO_Flag_Final.webp" alt="ქართული"/>
-    </button>
-    <button class="lang-btn lang-active" data-lang="en" aria-label="Switch to English">
-      <img src="Images/UK_Flag.webp" alt="English"/>
-    </button>
   </div>
 
-  <!-- Floating CTA -->
-  <div class="floating-cta" id="floatingCta">
-    <a href="#contact">
-      <i class="fa-solid fa-bolt"></i> Get a Quote
-    </a>
-  </div>
-
-  <script src="language.js" defer></script>
-  <script src="effects.js" defer></script>
-  <script src="slider.js" defer></script>
-  <!-- Three.js (global builds — no module needed) -->
-  <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/examples/js/loaders/GLTFLoader.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/examples/js/controls/OrbitControls.js"></script>
-  <script src="digester-viewer.js" defer></script>
-
+  <script src="language.js?v=20261216c" defer></script>
+  <script src="effects.js?v=20261216c" defer></script>
+  <script src="slider.js?v=20261216c" defer></script>
+  <script src="map.js?v=20261216c" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/examples/js/loaders/GLTFLoader.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/examples/js/controls/OrbitControls.js" defer></script>
+  <script src="digester-viewer.js?v=20261216c" defer></script>
 </body>
 </html>
